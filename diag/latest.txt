@@ -1,0 +1,50 @@
+Openverse API 体检 @ 2026-11-29T11:04:01Z
+
+### 无过滤 q=dog
+  200  0.5s  https://api.openverse.org/v1/audio/?q=dog&page_size=2
+  Content-Type: application/json
+  count=None result_count=240 returned=2
+  keys=['alt_files', 'attribution', 'audio_set', 'bit_rate', 'category', 'creator', 'creator_url', 'detail_url', 'duration', 'fields_matched', 'filesize', 'filetype', 'foreign_landing_url', 'genres', 'id', 'indexed_on', 'license', 'license_url']
+  sample: source=freesound license=by-nc duration=6472 title='Dog Bark.wav'
+  url=https://cdn.freesound.org/previews/327/327666_5632380-hq.mp3
+
+### q=dog bark + source=freesound
+  200  0.4s  https://api.openverse.org/v1/audio/?q=dog+bark&page_size=2&source=freesound
+  Content-Type: application/json
+  count=None result_count=240 returned=2
+  keys=['alt_files', 'attribution', 'audio_set', 'bit_rate', 'category', 'creator', 'creator_url', 'detail_url', 'duration', 'fields_matched', 'filesize', 'filetype', 'foreign_landing_url', 'genres', 'id', 'indexed_on', 'license', 'license_url']
+  sample: source=freesound license=by duration=66667 title='Dog Barking, Single, A.wav'
+  url=https://cdn.freesound.org/previews/406/406085_5121236-hq.mp3
+
+### q=dog bark + source=freesound + license=cc0,by
+  200  0.4s  https://api.openverse.org/v1/audio/?q=dog+bark&page_size=2&source=freesound&license=cc0%2Cby
+  Content-Type: application/json
+  count=None result_count=240 returned=2
+  keys=['alt_files', 'attribution', 'audio_set', 'bit_rate', 'category', 'creator', 'creator_url', 'detail_url', 'duration', 'fields_matched', 'filesize', 'filetype', 'foreign_landing_url', 'genres', 'id', 'indexed_on', 'license', 'license_url']
+  sample: source=freesound license=by duration=66667 title='Dog Barking, Single, A.wav'
+  url=https://cdn.freesound.org/previews/406/406085_5121236-hq.mp3
+
+### q=dog bark 仅 license=cc0,by
+  200  0.3s  https://api.openverse.org/v1/audio/?q=dog+bark&page_size=2&license=cc0%2Cby
+  Content-Type: application/json
+  count=None result_count=240 returned=2
+  keys=['alt_files', 'attribution', 'audio_set', 'bit_rate', 'category', 'creator', 'creator_url', 'detail_url', 'duration', 'fields_matched', 'filesize', 'filetype', 'foreign_landing_url', 'genres', 'id', 'indexed_on', 'license', 'license_url']
+  sample: source=freesound license=by duration=66667 title='Dog Barking, Single, A.wav'
+  url=https://cdn.freesound.org/previews/406/406085_5121236-hq.mp3
+
+### page_size=100 + source=freesound
+  401  0.4s  https://api.openverse.org/v1/audio/?q=dog&page_size=100&source=freesound
+  Content-Type: application/json
+  body: {"detail":"page_size may not exceed 20 for anonymous requests"}
+
+### 空 q + page_size=1
+  200  0.4s  https://api.openverse.org/v1/audio/?q=&page_size=1
+  Content-Type: application/json
+  count=None result_count=240 returned=1
+  keys=['alt_files', 'attribution', 'audio_set', 'bit_rate', 'category', 'creator', 'creator_url', 'detail_url', 'duration', 'fields_matched', 'filesize', 'filetype', 'foreign_landing_url', 'genres', 'id', 'indexed_on', 'license', 'license_url']
+  sample: source=jamendo license=by-nc-sa duration=274000 title='The SlowDown Pt2'
+  url=https://prod-1.storage.jamendo.com/?trackid=939892&format=mp32
+
+### 试下载样例音频
+  200 content-type=audio/mpeg length=131575 final=https://cdn.freesound.org/previews/327/327666_5632380-hq.mp3
+  已读 131575 字节
