@@ -31,7 +31,7 @@ permissions:
 
 concurrency:
   group: fetch-sfx-main
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   fetch:
@@ -48,7 +48,7 @@ jobs:
       - name: Install deps
         run: pip install -r requirements.txt
 
-      - name: Fetch from Openverse
+      - name: Fetch per category and commit each
         env:
           CATS: ${{ inputs.categories || 'all' }}
           TOTAL: ${{ inputs.total || '400' }}
@@ -57,17 +57,45 @@ jobs:
           OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
           OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
         run: |
-          set -euo pipefail
-          ARGS=(--total "$TOTAL" --license "$LICENSES" --pages 1)
+          set -uo pipefail
+          git config user.name "sfx-bot"
+          git config user.email "sfx-bot@users.noreply.github.com"
+
           if [ "$CATS" = "all" ] || [ -z "$CATS" ]; then
-            ARGS+=(--all)
+            LIST=(animals traffic life ambience human)
           else
-            IFS=',' read -ra LIST <<< "$CATS"
-            for c in "${LIST[@]}"; do ARGS+=(--category "$(echo "$c" | xargs)"); done
+            IFS=',' read -r -a LIST <<< "$CATS"
           fi
-          if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
-          echo "python fetch_openverse.py ${ARGS[*]}"
-          python fetch_openverse.py "${ARGS[@]}"
+          count=${#LIST[@]}
+          budget=$(( TOTAL / count ))
+          [ "$budget" -lt 1 ] && budget=1
+          echo "分类: ${LIST[*]}  每类 $budget 条"
+
+          fail=0
+          for cat in "${LIST[@]}"; do
+            cat="$(echo "$cat" | xargs)"
+            echo "::group::== 采集 $cat ($budget 条) =="
+            ARGS=(--category "$cat" --total "$budget" --license "$LICENSES" --pages 1)
+            if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
+            echo "python fetch_openverse.py ${ARGS[*]}"
+            python fetch_openverse.py "${ARGS[@]}" || fail=1
+            echo "::endgroup::"
+
+            git add -A sfx
+            if git diff --cached --quiet; then
+              echo "[$cat] 没有新增文件"
+              continue
+            fi
+            git commit -q -m "chore: fetch sfx $cat ($(date -u +%Y-%m-%dT%H:%MZ))"
+            pushed=0
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin main || true
+              if git push; then pushed=1; break; fi
+              sleep 5
+            done
+            echo "[$cat] push=$pushed"
+          done
+
           {
             echo "### 采集结果"
             echo ""
@@ -76,23 +104,7 @@ jobs:
             du -sh sfx 2>/dev/null | xargs echo "总大小:"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Commit results
-        run: |
-          git config user.name "sfx-bot"
-          git config user.email "sfx-bot@users.noreply.github.com"
-          git add -A sfx
-          if git diff --cached --quiet; then
-            echo "没有新增文件"
-            exit 0
-          fi
-          git commit -m "chore: fetch sfx ($(date -u +%Y-%m-%dT%H:%MZ))"
-          for i in 1 2 3; do
-            git pull --rebase --autostash origin main || true
-            if git push; then exit 0; fi
-            sleep 5
-          done
-          exit 1
+          exit $fail
 
       - name: Upload artifact
         if: always()
