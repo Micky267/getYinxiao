@@ -1,0 +1,47 @@
+name: diag-api
+
+# 只手动触发，或本文件自身变更时跑一次；结果写进 diag/latest.txt 提交回仓库，
+# 这样本地 git pull 就能看到（Actions 日志需要登录才看得到）。
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/diag.yml
+
+permissions:
+  contents: write
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: pip install "requests>=2.31,<3"
+
+      - name: Probe Openverse
+        run: python tools/diag_api.py --out diag/latest.txt
+
+      - name: Commit report
+        run: |
+          git config user.name "sfx-bot"
+          git config user.email "sfx-bot@users.noreply.github.com"
+          git add -A diag
+          if git diff --cached --quiet; then
+            echo "报告无变化"
+            exit 0
+          fi
+          git commit -m "chore: api diag $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push; then exit 0; fi
+            sleep 5
+          done
+          exit 1

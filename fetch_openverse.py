@@ -107,14 +107,25 @@ def search(session: requests.Session, query: str, *, license_codes: str,
         "mature": "false",
     }
 
-    for attempt in range(3):
+    for attempt in range(5):
         try:
             r = session.get(f"{API_BASE}/audio/", params=params, timeout=40)
-            r.raise_for_status()
+            if r.status_code == 429:
+                wait = r.headers.get("Retry-After") or ""
+                try:
+                    delay = float(wait)
+                except (TypeError, ValueError):
+                    delay = min(60.0 * (attempt + 1), 300.0)
+                log(f"  ! 被限流 429，等待 {delay:.0f}s（第{attempt + 1}次）")
+                time.sleep(min(max(delay, 1.0), 300.0))
+                continue
+            if r.status_code >= 400:
+                log(f"  ! HTTP {r.status_code} {r.url} :: {r.text[:300]}")
+                r.raise_for_status()
             maybe_throttle(r)
             return r.json()
         except Exception as exc:  # noqa: BLE001
-            if attempt == 2:
+            if attempt == 4:
                 raise
             log(f"! 搜索失败（{query}, 第{attempt + 1}次）: {exc}")
             time.sleep(2 * (attempt + 1))
@@ -229,6 +240,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--source", default="freesound",
                         help="音频来源，默认 freesound（真正的音效库）")
     parser.add_argument("--pages", type=int, default=2, help="每个关键词翻几页")
+    parser.add_argument("--page-size", type=int, default=100,
+                        help="每页返回条数（1-500，越大越省请求）")
     parser.add_argument("--out", default="sfx", help="输出目录")
     parser.add_argument("--presets", default="presets.json")
     parser.add_argument("--dry-run", action="store_true", help="只搜不下")
@@ -265,6 +278,7 @@ def main(argv: list[str] | None = None) -> int:
     budget = max(1, args.total // len(chosen))
     saved = 0
     previewed = 0
+    found = 0
     failed = 0
     manifest_fh = manifest_path.open("a", encoding="utf-8")
     try:
@@ -287,7 +301,7 @@ def main(argv: list[str] | None = None) -> int:
                         break
                     try:
                         data = search(session, query, license_codes=args.license,
-                                      source=args.source, page_size=30, page=page)
+                                      source=args.source, page_size=args.page_size, page=page)
                     except Exception as exc:  # noqa: BLE001
                         log(f"  ! {query} 第{page}页搜索失败: {exc}")
                         break
@@ -296,6 +310,7 @@ def main(argv: list[str] | None = None) -> int:
                     if not results:
                         break
                     for item in results:
+                        found += 1
                         if got >= per_query or saved >= args.total:
                             break
                         landing = item.get("foreign_landing_url") or item.get("url")
@@ -367,6 +382,16 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         log(f"\n预览完成：{previewed} 条可下载（未落盘），失败 {failed} 条")
         return 0
+    if saved == 0 and (failed or found == 0):
+        # 有候选却全部下载失败，或 84 个关键词一条都没搜到 —— 都说明链路坏了，必须让 CI 红
+        log(f"\n! 一条都没下到（候选 {found} 条，失败 {failed} 条）。排查顺序：")
+        log("  1) 先 --dry-run 看搜索有没有结果")
+        log("  2) 看上面日志里有没有 429 / 403 / 4xx 及响应体")
+        log("  3) 配 OPENVERSE_CLIENT_ID/SECRET 提高额度")
+        log("  4) 看仓库里 diag/latest.txt 的 API 体检报告")
+        return 3
+    if saved == 0:
+        log(f"\n没有新增：搜到 {found} 条候选，但都被时长/去重过滤掉了（这不算故障）")
 
     log(f"\n完成：新增 {saved} 条，失败 {failed} 条，累计 {len(uniq)} 条")
     log(f"清单：{out_dir / 'ATTRIBUTION.md'}  |  {out_dir / 'credits.csv'}")

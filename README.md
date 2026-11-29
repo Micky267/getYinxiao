@@ -57,11 +57,24 @@ python fetch_openverse.py --all --total 400
 --license cc0,by          许可证白名单
 --source freesound        音频来源，默认 freesound（真正的音效库，别用 jamendo，那是音乐）
 --pages 2                 每个关键词翻几页
+--page-size 100           每页条数（1-500，越大越省请求）
 --out sfx                 输出目录
 --dry-run                 只搜不下载
 ```
 
-### 4. 提升额度（可选）
+退出码：`0` 正常；`3` 说明「有候选但全下载失败」或「一个关键词都没搜到」——CI 会因此变红，不会假绿。
+
+### 4. 出问题了先跑体检
+
+```text
+python tools/diag_api.py --out diag/latest.txt   # 在能连 Openverse 的机器上
+```
+
+它会打印 6 组请求的状态码、`X-RateLimit-*`、返回条数、样例音频地址和试下载结果。
+在 Actions 里由 `diag-api` 工作流自动跑，报告提交到 `diag/latest.txt`——**日志要登录才能看，
+报告提交回仓库后本地 `git pull` 就能读**。
+
+### 5. 提升额度（可选）
 
 匿名额度很低。到 <https://openverse.org> 注册后申请 API client，在仓库
 **Settings → Secrets and variables → Actions** 里加：

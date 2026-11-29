@@ -164,6 +164,19 @@ def main() -> int:
         check(rc4 == 0, "dry-run 退出码 0")
         check(not list((out3 / "animals").glob("*.mp3")), "dry-run 无音频文件")
 
+        print("· 搜索零结果必须报错（防止 CI 假绿）")
+        class EmptySession(FakeSession):
+            def get(self, url, params=None, timeout=None, stream=False):
+                if url.rstrip("/").endswith("/audio"):
+                    return FakeResp(payload={"count": 0, "result_count": 0, "results": []})
+                return FakeResp(body=AUDIO_BYTES, content_type="audio/mpeg")
+
+        out4 = Path(tmp) / "sfx4"
+        f.make_session = lambda: EmptySession()
+        rc5 = f.main(["--category", "animals", "--total", "3", "--pages", "1",
+                      "--out", str(out4)])
+        check(rc5 == 3, f"零结果退出码 3（实得 {rc5}）")
+
     print("\n全部通过")
     return 0
 

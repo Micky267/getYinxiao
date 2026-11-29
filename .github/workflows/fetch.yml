@@ -87,7 +87,12 @@ jobs:
             exit 0
           fi
           git commit -m "chore: fetch sfx ($(date -u +%Y-%m-%dT%H:%MZ))"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push; then exit 0; fi
+            sleep 5
+          done
+          exit 1
 
       - name: Upload artifact
         if: always()
