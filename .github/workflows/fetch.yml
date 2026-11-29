@@ -1,0 +1,99 @@
+name: fetch-sfx
+
+on:
+  workflow_dispatch:
+    inputs:
+      categories:
+        description: "分类：all 或逗号分隔（animals,traffic,life,ambience,human）"
+        required: false
+        default: all
+      total:
+        description: "总条数"
+        required: false
+        default: "400"
+      per_query:
+        description: "每个关键词最多几条（留空自动分配）"
+        required: false
+        default: ""
+      licenses:
+        description: "许可证代码，逗号分隔"
+        required: false
+        default: "cc0,by"
+  push:
+    branches: [main]
+    paths:
+      - presets.json
+      - fetch_openverse.py
+      - .github/workflows/fetch.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sfx
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install deps
+        run: pip install -r requirements.txt
+
+      - name: Fetch from Openverse
+        env:
+          CATS: ${{ inputs.categories || 'all' }}
+          TOTAL: ${{ inputs.total || '400' }}
+          PERQ: ${{ inputs.per_query }}
+          LICENSES: ${{ inputs.licenses || 'cc0,by' }}
+          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
+          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
+        run: |
+          set -euo pipefail
+          ARGS=(--total "$TOTAL" --license "$LICENSES")
+          if [ "$CATS" = "all" ] || [ -z "$CATS" ]; then
+            ARGS+=(--all)
+          else
+            IFS=',' read -ra LIST <<< "$CATS"
+            for c in "${LIST[@]}"; do ARGS+=(--category "$(echo "$c" | xargs)"); done
+          fi
+          if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
+          echo "python fetch_openverse.py ${ARGS[*]}"
+          python fetch_openverse.py "${ARGS[@]}"
+          {
+            echo "### 采集结果"
+            echo ""
+            echo '```'
+            find sfx -type f \( -name '*.mp3' -o -name '*.ogg' -o -name '*.wav' -o -name '*.flac' -o -name '*.m4a' \) | wc -l | xargs echo "音频文件数:"
+            du -sh sfx 2>/dev/null | xargs echo "总大小:"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit results
+        run: |
+          git config user.name "sfx-bot"
+          git config user.email "sfx-bot@users.noreply.github.com"
+          git add -A sfx
+          if git diff --cached --quiet; then
+            echo "没有新增文件"
+            exit 0
+          fi
+          git commit -m "chore: fetch sfx ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sfx-${{ github.run_number }}
+          path: sfx
+          if-no-files-found: warn
+          retention-days: 30

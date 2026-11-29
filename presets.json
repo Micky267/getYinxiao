@@ -1,0 +1,119 @@
+{
+  "_comment": "每个 query 会单独搜索一次；per_query 由命令行控制，total 为全局上限。duration 单位为秒，ambience 允许长音频。",
+  "categories": {
+    "animals": {
+      "label": "动物",
+      "duration": [0, 40],
+      "queries": [
+        "dog bark",
+        "cat meow",
+        "bird chirp",
+        "rooster crow",
+        "horse neigh",
+        "cow moo",
+        "sheep bleat",
+        "pig grunt",
+        "frog croak",
+        "cricket insect",
+        "bee buzz",
+        "wolf howl",
+        "owl hoot",
+        "duck quack",
+        "chicken cluck",
+        "mouse squeak"
+      ]
+    },
+    "traffic": {
+      "label": "车与交通",
+      "duration": [0, 60],
+      "queries": [
+        "car horn",
+        "car passing by",
+        "car engine start",
+        "car door close",
+        "motorcycle passing",
+        "bicycle bell",
+        "bus passing",
+        "truck horn",
+        "train passing",
+        "train horn",
+        "airplane flyover",
+        "helicopter",
+        "ambulance siren",
+        "police siren",
+        "traffic ambience",
+        "skateboard"
+      ]
+    },
+    "life": {
+      "label": "生活",
+      "duration": [0, 30],
+      "queries": [
+        "door open",
+        "door close",
+        "knock on door",
+        "footsteps",
+        "keys jingle",
+        "dishes clatter",
+        "water pour",
+        "faucet running",
+        "kettle whistle",
+        "clock ticking",
+        "phone ring",
+        "keyboard typing",
+        "paper rustle",
+        "zipper",
+        "chair scrape",
+        "light switch",
+        "toilet flush",
+        "vacuum cleaner",
+        "washing machine",
+        "glass clink"
+      ]
+    },
+    "ambience": {
+      "label": "环境氛围",
+      "duration": [3, 180],
+      "queries": [
+        "rain",
+        "thunder",
+        "wind",
+        "forest ambience",
+        "ocean waves",
+        "river stream",
+        "cafe crowd",
+        "city street",
+        "crowd talking",
+        "fire crackle",
+        "night crickets",
+        "busy restaurant",
+        "office ambience",
+        "library room tone",
+        "market crowd",
+        "playground children"
+      ]
+    },
+    "human": {
+      "label": "人声拟声",
+      "duration": [0, 20],
+      "queries": [
+        "laugh",
+        "sigh",
+        "cough",
+        "sneeze",
+        "applause",
+        "whistle",
+        "baby cry",
+        "breathing",
+        "crowd cheer",
+        "gasp",
+        "snore",
+        "yawn",
+        "shush",
+        "clap",
+        "footstep on gravel",
+        "swallow"
+      ]
+    }
+  }
+}
