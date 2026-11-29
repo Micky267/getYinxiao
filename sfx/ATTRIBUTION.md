@@ -3,9 +3,9 @@
 本文件由 `fetch_openverse.py` 自动生成，请勿手改。
 把本目录的音频随产品分发时，**必须**保留本文件（CC0 除外，但建议保留）。
 
-共 313 条音效。
+共 391 条音效。
 
-## CC0 1.0（公共领域贡献，可自由商用与再分发）（206 条）
+## CC0 1.0（公共领域贡献，可自由商用与再分发）（258 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
@@ -111,6 +111,58 @@
 | `sfx/animals/freesound-f56ee45a-0b7e-4f2c-9c86-6e79320a0076__squeak-wav.mp3` | squeak.wav | semccab | [freesound](https://freesound.org/people/semccab/sounds/154381) |
 | `sfx/animals/freesound-f5a7a001-4fcf-4eb3-a0e6-1225e5efa679__rooster-crow-3-96khz-wav.mp3` | Rooster - Crow 3 - 96kHz.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/233167) |
 | `sfx/animals/freesound-ff848bb2-513c-432e-8aa3-7583e79f3105__frog-croaking-sound-effect.mp3` | Frog croaking sound effect | betterchinese | [freesound](https://freesound.org/people/betterchinese/sounds/354132) |
+| `sfx/human/freesound-03069721-4437-4cb3-ae1a-10f19885c88f__lady-gasping-in-surprise-and-going-ooo.mp3` | Lady gasping in surprise and going 'Ooo' | SoundsExciting | [freesound](https://freesound.org/people/SoundsExciting/sounds/207325) |
+| `sfx/human/freesound-05cc3db9-4fdf-4167-a7af-207cb74ac7b1__male-long-sigh-close.mp3` | male long sigh- close | morganveilleux | [freesound](https://freesound.org/people/morganveilleux/sounds/389998) |
+| `sfx/human/freesound-0b72d643-a838-4106-9dd3-c2badaa16a60__fast-snore-wav.mp3` | Fast Snore .wav | bsmacbride | [freesound](https://freesound.org/people/bsmacbride/sounds/108519) |
+| `sfx/human/freesound-0cd06fc5-da44-441b-b7b9-a5e06ec60462__male-gasp-1-wav.mp3` | Male Gasp 1.wav | jawbutch | [freesound](https://freesound.org/people/jawbutch/sounds/344407) |
+| `sfx/human/freesound-0fa1b09c-51dd-4984-92d0-d5828e932b84__sh-sound-effect-voice-shh.mp3` | sh sound effect (voice shh) | connerdrake98 | [freesound](https://freesound.org/people/connerdrake98/sounds/701175) |
+| `sfx/human/freesound-1f21fda8-d0cd-4eb1-a228-b672fa3b5ec2__female-sigh-medium-distance.mp3` | female sigh- medium distance | morganveilleux | [freesound](https://freesound.org/people/morganveilleux/sounds/389992) |
+| `sfx/human/freesound-24643419-5d96-425d-aea9-9c560a6f3fa3__female-breathing-heavily.mp3` | Female Breathing heavily | OwlStorm | [freesound](https://freesound.org/people/OwlStorm/sounds/151206) |
+| `sfx/human/freesound-272f7458-efeb-4875-9e53-a5cfcfbb5e63__01-baby-crying-winding-down-wav.mp3` | 01 baby crying winding down.wav | PickleJones | [freesound](https://freesound.org/people/PickleJones/sounds/151081) |
+| `sfx/human/freesound-2e9305b1-5a68-442f-8d60-81593c91fb23__man-coughing-cough.mp3` | Man Coughing Cough | deleted_user_7146007 | [freesound](https://freesound.org/people/deleted_user_7146007/sounds/383783) |
+| `sfx/human/freesound-34bff6ca-bee8-43ac-8df6-3a5262523da2__film-slate-clap-fx.mp3` | Film Slate Clap FX | chewyy56 | [freesound](https://freesound.org/people/chewyy56/sounds/194719) |
+| `sfx/human/freesound-378fd6ce-3c13-4ce8-8ad7-e908633381ad__snoring-cat-wav.mp3` | Snoring Cat.wav | lolamadeus | [freesound](https://freesound.org/people/lolamadeus/sounds/196255) |
+| `sfx/human/freesound-385291bc-1a04-46a7-84ba-15387cc708fe__cough.mp3` | Cough | Fabrizio84 | [freesound](https://freesound.org/people/Fabrizio84/sounds/457972) |
+| `sfx/human/freesound-3b1dd391-5416-45e3-a67e-c62cb518eba5__baby-crying-loud.mp3` | baby crying loud | organicmanpl | [freesound](https://freesound.org/people/organicmanpl/sounds/436915) |
+| `sfx/human/freesound-42456a37-8b9b-43f8-bbb9-fd83fc4c002a__woman-sigh.mp3` | woman sigh | threadzz | [freesound](https://freesound.org/people/threadzz/sounds/384992) |
+| `sfx/human/freesound-4dec51fa-e24f-4a6a-b0ea-3886e0ad3439__heavy-breathing.mp3` | Heavy Breathing | Under7dude | [freesound](https://freesound.org/people/Under7dude/sounds/163383) |
+| `sfx/human/freesound-4eea677a-c2db-46df-a178-3ba7456fc770__applause-5.mp3` | Applause 5 | unfa | [freesound](https://freesound.org/people/unfa/sounds/162764) |
+| `sfx/human/freesound-4f285366-90f4-44f7-8559-458fb33e0384__a-yawn.mp3` | A Yawn | karinalarasart | [freesound](https://freesound.org/people/karinalarasart/sounds/440922) |
+| `sfx/human/freesound-58e4c675-557b-4ff6-8260-d7f728f8e4d8__hiking-boot-footsteps-on-gravel.mp3` | Hiking Boot Footsteps on Gravel | Fission9 | [freesound](https://freesound.org/people/Fission9/sounds/521588) |
+| `sfx/human/freesound-59863605-3211-4eec-a758-bb7015952e6d__footsteps-in-gravel.mp3` | Footsteps in Gravel | petebuchwald | [freesound](https://freesound.org/people/petebuchwald/sounds/273354) |
+| `sfx/human/freesound-5f41f6c7-03b3-4327-a8a9-c93fd999c56e__sigh-male.mp3` | Sigh, male | giddster | [freesound](https://freesound.org/people/giddster/sounds/336539) |
+| `sfx/human/freesound-5fe5de4e-a117-4886-9112-78c6dbb7ad58__coughing-cough-wav.mp3` | Coughing Cough.wav | husky70 | [freesound](https://freesound.org/people/husky70/sounds/157296) |
+| `sfx/human/freesound-607f7103-3487-4765-9d30-1f63f6a1dfe2__a-clap.mp3` | A Clap | maycuddlepie | [freesound](https://freesound.org/people/maycuddlepie/sounds/330296) |
+| `sfx/human/freesound-6401cd0f-9abb-4025-b501-cb6ff1adc084__sip-of-coffee-swallow-then-ah.mp3` | Sip of coffee, swallow then 'ah' | odditonic | [freesound](https://freesound.org/people/odditonic/sounds/194808) |
+| `sfx/human/freesound-66e8178a-e616-4933-b512-bd23773e8753__shush.mp3` | Shush! | OwlStorm | [freesound](https://freesound.org/people/OwlStorm/sounds/151224) |
+| `sfx/human/freesound-6dd376bc-659e-4450-b885-e56b3c2083c7__swallow-water-wav.mp3` | swallow water.wav | anagar | [freesound](https://freesound.org/people/anagar/sounds/267932) |
+| `sfx/human/freesound-7ba44f44-cff4-447e-991a-4739e4696a86__baby-crying-in-a-dark-corridor-wav.mp3` | baby crying in a dark corridor.wav | Mellun | [freesound](https://freesound.org/people/Mellun/sounds/582341) |
+| `sfx/human/freesound-7d0cb30b-6ed2-465c-9784-b393b8363056__cheering-and-clapping-crowd-1.mp3` | cheering and clapping crowd 1 | AlaskaRobotics | [freesound](https://freesound.org/people/AlaskaRobotics/sounds/221568) |
+| `sfx/human/freesound-8174778b-c78a-4aa0-bf4a-294209b42747__sneeze-03-aiff.mp3` | Sneeze 03.aiff | SoundCollectah | [freesound](https://freesound.org/people/SoundCollectah/sounds/167640) |
+| `sfx/human/freesound-87ffbec8-5d80-4d0d-bc61-b59f77cbde01__snoring.mp3` | Snoring | HogantheLogan | [freesound](https://freesound.org/people/HogantheLogan/sounds/466792) |
+| `sfx/human/freesound-8d2054fe-bf50-4524-96ac-e857b602437d__woman-sexy-shhh-wav.mp3` | woman sexy shhh.wav | JanJanTO | [freesound](https://freesound.org/people/JanJanTO/sounds/321588) |
+| `sfx/human/freesound-8e0e5431-1db9-477c-9dee-ea88bf951808__yawning-man-mp3.mp3` | Yawning Man.mp3 | husky70 | [freesound](https://freesound.org/people/husky70/sounds/157303) |
+| `sfx/human/freesound-9e08858d-a7d0-41ab-890c-849473c7f685__boy-or-young-child-laughing.mp3` | Boy or Young Child Laughing | OBXJohn | [freesound](https://freesound.org/people/OBXJohn/sounds/365632) |
+| `sfx/human/freesound-9f869849-90b0-4a74-8f12-d49a2f1ee658__crowd-cheering.mp3` | Crowd Cheering | SoundsExciting | [freesound](https://freesound.org/people/SoundsExciting/sounds/365132) |
+| `sfx/human/freesound-a2936960-278a-4b59-9f36-b5edad671794__applause-4-wav.mp3` | Applause 4.WAV | Sandermotions | [freesound](https://freesound.org/people/Sandermotions/sounds/277019) |
+| `sfx/human/freesound-b29b7ec3-c9ba-4e60-831c-3fb9a224cf89__01-baby-crying-hard-wav.mp3` | 01 baby crying hard.wav | PickleJones | [freesound](https://freesound.org/people/PickleJones/sounds/151085) |
+| `sfx/human/freesound-baf7990c-657a-47ab-83c0-4ec2437095c3__applause-2-wav.mp3` | Applause 2.WAV | Sandermotions | [freesound](https://freesound.org/people/Sandermotions/sounds/277021) |
+| `sfx/human/freesound-bde73d71-ef4f-4f70-9766-5bf5e3fb670f__sigh-groan-wav.mp3` | sigh, groan.WAV | Flash_Shumway | [freesound](https://freesound.org/people/Flash_Shumway/sounds/114725) |
+| `sfx/human/freesound-bfb7ab87-0f69-4417-aa76-fa77282d556f__short-crowd-cheer-2-flac.mp3` | Short Crowd Cheer 2.flac | qubodup | [freesound](https://freesound.org/people/qubodup/sounds/182572) |
+| `sfx/human/freesound-c0bdec6f-8d5f-43b0-9fc4-2c3f9738cf1d__clap-mix-wav.mp3` | clap mix.wav | young_daddy | [freesound](https://freesound.org/people/young_daddy/sounds/24786) |
+| `sfx/human/freesound-c0fc352e-efd1-4696-b40f-c5beb126e87c__sssh-wav.mp3` | sssh.wav | elliedixon | [freesound](https://freesound.org/people/elliedixon/sounds/418370) |
+| `sfx/human/freesound-c5ded509-7d4e-412c-9851-f2f942b158d9__knight-right-footstep-on-gravel-5-with-chainmail.mp3` | Knight Right Footstep on Gravel 5 (With Chainmail) | Ali_6868 | [freesound](https://freesound.org/people/Ali_6868/sounds/384890) |
+| `sfx/human/freesound-c80ae9c9-9f84-4b03-8bc1-27c87feef9dd__medium-crowd-cheering-02.mp3` | Medium crowd cheering 02 | misjoc | [freesound](https://freesound.org/people/misjoc/sounds/400586) |
+| `sfx/human/freesound-d1bd3825-2936-4154-bdec-e8ef6906a17e__sneeze.mp3` | sneeze | organicmanpl | [freesound](https://freesound.org/people/organicmanpl/sounds/185619) |
+| `sfx/human/freesound-d76fa037-eb8b-4f0f-994b-24674dbf5724__coughing.mp3` | coughing | Eelke | [freesound](https://freesound.org/people/Eelke/sounds/184871) |
+| `sfx/human/freesound-d7b70792-b273-4386-b719-48ce9b81fd31__applause-1-wav.mp3` | Applause 1.WAV | Sandermotions | [freesound](https://freesound.org/people/Sandermotions/sounds/277022) |
+| `sfx/human/freesound-d97d553e-e4cb-48ad-a48d-26743b66b6c3__small-crowd-laughing.mp3` | Small Crowd Laughing | snakebarney | [freesound](https://freesound.org/people/snakebarney/sounds/138112) |
+| `sfx/human/freesound-dceafb13-1fda-4120-a27a-ef1714ba56ff__knight-left-footstep-on-gravel-2-with-chainmail.mp3` | Knight Left Footstep on Gravel 2 (With Chainmail) | Ali_6868 | [freesound](https://freesound.org/people/Ali_6868/sounds/384881) |
+| `sfx/human/freesound-e6fd7a8b-9a2a-4ceb-a7b7-e89c41e53f3c__coughing-young-man-me-wav.mp3` | Coughing Young Man (me).wav | RutgerMuller | [freesound](https://freesound.org/people/RutgerMuller/sounds/51136) |
+| `sfx/human/freesound-eed4432e-f762-4a77-b9cc-8daa12f878e6__breath-human-sci-wav.mp3` | Breath Human Sci.wav | cidchili | [freesound](https://freesound.org/people/cidchili/sounds/54961) |
+| `sfx/human/freesound-efb3ac5e-e74a-409f-a7f0-bce950780d03__male-gasp-4-wav.mp3` | Male Gasp 4.wav | jawbutch | [freesound](https://freesound.org/people/jawbutch/sounds/344415) |
+| `sfx/human/freesound-f72f6ffa-9430-44af-bb9b-9762115f4931__sneeze-02-aiff.mp3` | Sneeze 02.aiff | SoundCollectah | [freesound](https://freesound.org/people/SoundCollectah/sounds/167641) |
+| `sfx/human/freesound-f99b96a6-ee2a-40f2-b28c-14a2fbc8c1a8__clapping-and-yelling.mp3` | Clapping and Yelling | donut-kiss | [freesound](https://freesound.org/people/donut-kiss/sounds/130326) |
 | `sfx/life/freesound-0199bc54-a7b6-48da-a80b-84957d2d0b4f__wrapping-paper-rustle.mp3` | Wrapping Paper Rustle | Eipeiknip | [freesound](https://freesound.org/people/Eipeiknip/sounds/344433) |
 | `sfx/life/freesound-03a6e3f8-4f31-4fc0-a631-0a140bd389e2__door-close-03-wav.mp3` | Door - Close 03.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/219495) |
 | `sfx/life/freesound-073289c0-07db-49f6-bd05-39d4bab57dc8__toilet-flushing.mp3` | Toilet Flushing | lorenzgillner | [freesound](https://freesound.org/people/lorenzgillner/sounds/274448) |
@@ -216,7 +268,7 @@
 | `sfx/traffic/freesound-f60deb8a-0e36-4ac6-ac87-8855df52194a__airplane-flyover-mp3.mp3` | AIRPLANE FLYOVER.mp3 | tubbers | [freesound](https://freesound.org/people/tubbers/sounds/211870) |
 | `sfx/traffic/freesound-fb57293c-b519-4a86-83a5-ad9a9bfd05f9__traffic-2-bus-passing.mp3` | Traffic 2, bus passing | giddster | [freesound](https://freesound.org/people/giddster/sounds/336648) |
 
-## CC BY（需署名）（107 条）
+## CC BY（需署名）（133 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
@@ -273,6 +325,32 @@
 | `sfx/animals/freesound-f4687837-3600-4653-ab71-4a879e91606b__20070918-galloping-horse-wav.mp3` | 20070918.galloping.horse.wav | dobroide | [freesound](https://freesound.org/people/dobroide/sounds/41180) |
 | `sfx/animals/freesound-f7d0f156-f007-4a61-8eeb-9f964ca0385f__cat-meow.mp3` | Cat Meow | yfjesse | [freesound](https://freesound.org/people/yfjesse/sounds/131201) |
 | `sfx/animals/freesound-fed72c46-fe80-4c2f-81fc-48e4f391a735__dog-bark-2.mp3` | Dog bark 2 | jorickhoofd | [freesound](https://freesound.org/people/jorickhoofd/sounds/160093) |
+| `sfx/human/freesound-01d51056-eb08-43f4-8b4a-5983f3cb353d__comedic-whistle-a-wav.mp3` | Comedic Whistle, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/345688) |
+| `sfx/human/freesound-18eb64eb-3068-42fe-b1de-f09608462112__me-yawning.mp3` | Me Yawning | sheblum | [freesound](https://freesound.org/people/sheblum/sounds/152851) |
+| `sfx/human/freesound-1ac840eb-f4f5-4cef-995f-48460348f39c__drinking-sip-swallow-gasp-2-wav.mp3` | Drinking Sip Swallow Gasp 2.wav | Stevious42 | [freesound](https://freesound.org/people/Stevious42/sounds/259641) |
+| `sfx/human/freesound-1ec996b6-9c1d-4708-a04e-5cb32cd3a2fc__sneeze-young-lady.mp3` | Sneeze - young lady | AderuMoro | [freesound](https://freesound.org/people/AderuMoro/sounds/237468) |
+| `sfx/human/freesound-341cf101-b578-4980-b9e4-4d6466d32e83__worried-breathing-reverb-wav.mp3` | worried breathing reverb.wav | Leady | [freesound](https://freesound.org/people/Leady/sounds/26723) |
+| `sfx/human/freesound-45e61da9-5c15-4f19-a1b4-ab7ced0709b3__yawning.mp3` | Yawning | ckvoiceover | [freesound](https://freesound.org/people/ckvoiceover/sounds/401338) |
+| `sfx/human/freesound-6b51ec99-fc3a-4810-bd4d-c0f5bfc6dbf0__baby-crying-1-sounds-at-ermfilm-pl-wav.mp3` | baby-crying-1_(sounds-AT-ermfilm_pl).wav | ermfilm | [freesound](https://freesound.org/people/ermfilm/sounds/107351) |
+| `sfx/human/freesound-71420c92-7a06-4ec0-a6ed-a1f6592d0700__fire-breathing-dragon-flac.mp3` | Fire-breathing dragon.flac | CGEffex | [freesound](https://freesound.org/people/CGEffex/sounds/94102) |
+| `sfx/human/freesound-72565573-dd24-46c6-8efa-588a29769165__footsteps-on-gravel.mp3` | Footsteps on gravel | Joozz | [freesound](https://freesound.org/people/Joozz/sounds/531952) |
+| `sfx/human/freesound-7b649359-44a1-4c07-a98c-7316c7923b59__evil-laugh-9-wav.mp3` | Evil Laugh 9.wav | Nanakisan | [freesound](https://freesound.org/people/Nanakisan/sounds/253534) |
+| `sfx/human/freesound-7d0319dc-2122-4d9e-b248-ba8726f88d5a__sneeze-single-a-wav.mp3` | Sneeze, Single, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/352177) |
+| `sfx/human/freesound-844b1592-b168-4320-ba2f-1fa39c6fdc0f__bird-whistling-robin-single-13-wav.mp3` | Bird Whistling, Robin, Single, 13.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/456440) |
+| `sfx/human/freesound-8a565223-0f15-48dc-af95-1ca63b247fc7__child-laughs.mp3` | child laughs | phantastonia | [freesound](https://freesound.org/people/phantastonia/sounds/273152) |
+| `sfx/human/freesound-9692f8b0-d7fa-4ec1-8359-dfdc2f245a54__swallowing-water-wav.mp3` | Swallowing Water.wav | Razzvio | [freesound](https://freesound.org/people/Razzvio/sounds/79146) |
+| `sfx/human/freesound-99107a3a-0855-4795-8c1c-6b21bab96eee__whistle-finger-short-a-wav.mp3` | Whistle, Finger, Short, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/423285) |
+| `sfx/human/freesound-9a267fcf-5b82-4bc1-9a29-2307a1b15f9c__whizzing-lip-whistle-a-wav.mp3` | Whizzing Lip Whistle, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/402821) |
+| `sfx/human/freesound-9f0b16e3-6d57-4c9e-85e2-1e8fd4fbef84__breath-gasp-02-wav.mp3` | Breath Gasp 02.wav | The Baron | [freesound](https://freesound.org/people/The%20Baron/sounds/98394) |
+| `sfx/human/freesound-a51bccdf-6722-4eec-8563-d52bab41522e__slide-whistle-descending-b-h4n-wav.mp3` | Slide Whistle, Descending, B (H4n).wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/410803) |
+| `sfx/human/freesound-c9710480-094c-4ec9-9414-75be32973dcc__drinking-sip-swallow-gasp-wav.mp3` | Drinking Sip Swallow Gasp.wav | Stevious42 | [freesound](https://freesound.org/people/Stevious42/sounds/259640) |
+| `sfx/human/freesound-cadd5269-32d5-4366-9e12-896e42e85a8a__long-slurp-swallow.mp3` | Long Slurp & Swallow | jsburgh | [freesound](https://freesound.org/people/jsburgh/sounds/267425) |
+| `sfx/human/freesound-cd5b4c8b-d2aa-4d3a-bf8d-22c37f705d6a__rbh-applause-05-big-wav.mp3` | rbh Applause 05 big.WAV | RHumphries | [freesound](https://freesound.org/people/RHumphries/sounds/1925) |
+| `sfx/human/freesound-d4d056eb-d59d-4152-9a89-60ed93b1436b__small-crowd-cheering-and-clapping-wav.mp3` | small crowd cheering and clapping.wav | Tomlija | [freesound](https://freesound.org/people/Tomlija/sounds/99634) |
+| `sfx/human/freesound-e4f2473c-0cd5-430c-a6cc-3bbe30051a4f__child-laughing-wav-file.mp3` | Child Laughing (wav file) | OBXJohn | [freesound](https://freesound.org/people/OBXJohn/sounds/242932) |
+| `sfx/human/freesound-ebe3138c-4df5-49cf-91e3-43c45417c4b2__yawn-2-wav.mp3` | yawn-2.wav | fer_t | [freesound](https://freesound.org/people/fer_t/sounds/94295) |
+| `sfx/human/freesound-fae18331-c761-439d-9772-ab30d53dfb4a__small-crowd-cheering-and-clapping-at-party-2-wav.mp3` | Small crowd cheering and clapping at party 2.wav | xtrsounder | [freesound](https://freesound.org/people/xtrsounder/sounds/202498) |
+| `sfx/human/freesound-fb21bcaa-cbc3-4070-99ef-55961849c09c__snoring-1.mp3` | Snoring 1 | sankalp | [freesound](https://freesound.org/people/sankalp/sounds/180334) |
 | `sfx/life/freesound-23b80a26-74e0-46e2-bc54-94431b5b4b62__washing-machine.mp3` | Washing Machine | primeval_polypod | [freesound](https://freesound.org/people/primeval_polypod/sounds/158631) |
 | `sfx/life/freesound-29043a77-ee33-406a-9347-113130207bb4__vacuum-cleaner.mp3` | Vacuum Cleaner | Clearwavsound | [freesound](https://freesound.org/people/Clearwavsound/sounds/523445) |
 | `sfx/life/freesound-30d3f72b-0328-4eb4-96f9-472e9b0bb39c__papers-rustling.mp3` | Papers Rustling | f4ngy | [freesound](https://freesound.org/people/f4ngy/sounds/240789) |
