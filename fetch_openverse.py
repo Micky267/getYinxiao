@@ -96,6 +96,10 @@ def maybe_throttle(resp: requests.Response) -> None:
             time.sleep(wait + 1)
 
 
+class ApiError(Exception):
+    """请求被 API 明确拒绝（4xx），重试没意义。"""
+
+
 def effective_page_size(session: requests.Session, wanted: int) -> int:
     """匿名请求 page_size 上限是 20（超了直接 401），带 token 才能到 500。"""
     if session.headers.get("Authorization"):
@@ -130,9 +134,13 @@ def search(session: requests.Session, query: str, *, license_codes: str,
                 continue
             if r.status_code >= 400:
                 log(f"  ! HTTP {r.status_code} {r.url} :: {r.text[:300]}")
+                if r.status_code != 429 and r.status_code < 500:
+                    raise ApiError(f"HTTP {r.status_code}: {r.text[:200]}")
                 r.raise_for_status()
             maybe_throttle(r)
             return r.json()
+        except ApiError:
+            raise
         except Exception as exc:  # noqa: BLE001
             if attempt == 4:
                 raise

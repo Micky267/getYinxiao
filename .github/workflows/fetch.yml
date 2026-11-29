@@ -30,7 +30,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: fetch-sfx
+  group: fetch-sfx-main
   cancel-in-progress: false
 
 jobs:
