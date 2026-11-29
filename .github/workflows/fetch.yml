@@ -58,7 +58,7 @@ jobs:
           OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
         run: |
           set -euo pipefail
-          ARGS=(--total "$TOTAL" --license "$LICENSES")
+          ARGS=(--total "$TOTAL" --license "$LICENSES" --pages 1)
           if [ "$CATS" = "all" ] || [ -z "$CATS" ]; then
             ARGS+=(--all)
           else
