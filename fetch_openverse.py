@@ -96,6 +96,15 @@ def maybe_throttle(resp: requests.Response) -> None:
             time.sleep(wait + 1)
 
 
+def effective_page_size(session: requests.Session, wanted: int) -> int:
+    """匿名请求 page_size 上限是 20（超了直接 401），带 token 才能到 500。"""
+    if session.headers.get("Authorization"):
+        return max(1, min(int(wanted), 500))
+    if wanted > 20:
+        log(f"· 匿名额度下 page_size 上限为 20，已从 {wanted} 调整为 20")
+    return max(1, min(int(wanted), 20))
+
+
 def search(session: requests.Session, query: str, *, license_codes: str,
            source: str, page_size: int, page: int) -> dict:
     params = {
@@ -240,8 +249,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--source", default="freesound",
                         help="音频来源，默认 freesound（真正的音效库）")
     parser.add_argument("--pages", type=int, default=2, help="每个关键词翻几页")
-    parser.add_argument("--page-size", type=int, default=100,
-                        help="每页返回条数（1-500，越大越省请求）")
+    parser.add_argument("--page-size", type=int, default=20,
+                        help="每页返回条数（匿名最多 20，带 token 最多 500）")
     parser.add_argument("--out", default="sfx", help="输出目录")
     parser.add_argument("--presets", default="presets.json")
     parser.add_argument("--dry-run", action="store_true", help="只搜不下")
@@ -276,9 +285,12 @@ def main(argv: list[str] | None = None) -> int:
         auth(session, cid, secret)
 
     budget = max(1, args.total // len(chosen))
+    allowed_licenses = {c.strip().lower() for c in args.license.split(",") if c.strip()}
+    page_size = effective_page_size(session, args.page_size)
     saved = 0
     previewed = 0
     found = 0
+    skipped_license = 0
     failed = 0
     manifest_fh = manifest_path.open("a", encoding="utf-8")
     try:
@@ -301,7 +313,7 @@ def main(argv: list[str] | None = None) -> int:
                         break
                     try:
                         data = search(session, query, license_codes=args.license,
-                                      source=args.source, page_size=args.page_size, page=page)
+                                      source=args.source, page_size=page_size, page=page)
                     except Exception as exc:  # noqa: BLE001
                         log(f"  ! {query} 第{page}页搜索失败: {exc}")
                         break
@@ -313,6 +325,10 @@ def main(argv: list[str] | None = None) -> int:
                         found += 1
                         if got >= per_query or saved >= args.total:
                             break
+                        # 兜底：不相信服务端过滤，许可不对的绝不落盘
+                        if (item.get("license") or "").lower() not in allowed_licenses:
+                            skipped_license += 1
+                            continue
                         landing = item.get("foreign_landing_url") or item.get("url")
                         if not landing or landing in seen:
                             continue
@@ -382,8 +398,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.dry_run:
         log(f"\n预览完成：{previewed} 条可下载（未落盘），失败 {failed} 条")
         return 0
-    if saved == 0 and (failed or found == 0):
-        # 有候选却全部下载失败，或 84 个关键词一条都没搜到 —— 都说明链路坏了，必须让 CI 红
+    if saved == 0 and (failed or found == 0 or (skipped_license and skipped_license == found)):
+        # 有候选却全部下载失败、一条都没搜到、或候选全被许可证挡掉 —— 都说明链路/前提有问题，必须让 CI 红
         log(f"\n! 一条都没下到（候选 {found} 条，失败 {failed} 条）。排查顺序：")
         log("  1) 先 --dry-run 看搜索有没有结果")
         log("  2) 看上面日志里有没有 429 / 403 / 4xx 及响应体")
@@ -393,7 +409,8 @@ def main(argv: list[str] | None = None) -> int:
     if saved == 0:
         log(f"\n没有新增：搜到 {found} 条候选，但都被时长/去重过滤掉了（这不算故障）")
 
-    log(f"\n完成：新增 {saved} 条，失败 {failed} 条，累计 {len(uniq)} 条")
+    log(f"\n完成：新增 {saved} 条，失败 {failed} 条，累计 {len(uniq)} 条"
+        f"（候选 {found} 条，因许可证不符跳过 {skipped_license} 条）")
     log(f"清单：{out_dir / 'ATTRIBUTION.md'}  |  {out_dir / 'credits.csv'}")
     return 0
 

@@ -57,7 +57,7 @@ python fetch_openverse.py --all --total 400
 --license cc0,by          许可证白名单
 --source freesound        音频来源，默认 freesound（真正的音效库，别用 jamendo，那是音乐）
 --pages 2                 每个关键词翻几页
---page-size 100           每页条数（1-500，越大越省请求）
+--page-size 20            每页条数（匿名最多 20，带 token 最多 500；超了 API 直接 401）
 --out sfx                 输出目录
 --dry-run                 只搜不下载
 ```

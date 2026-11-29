@@ -52,6 +52,7 @@ class FakeSession:
 
     def __init__(self):
         self.calls = []
+        self.headers = {}
 
     def get(self, url, params=None, timeout=None, stream=False):
         self.calls.append((url, dict(params or {})))
@@ -176,6 +177,23 @@ def main() -> int:
         rc5 = f.main(["--category", "animals", "--total", "3", "--pages", "1",
                       "--out", str(out4)])
         check(rc5 == 3, f"零结果退出码 3（实得 {rc5}）")
+
+        print("· 服务端返回 NC 许可证时必须拒绝落盘")
+        class NcSession(FakeSession):
+            def get(self, url, params=None, timeout=None, stream=False):
+                if url.rstrip("/").endswith("/audio"):
+                    items = FakeSession._items("dog bark", 1)
+                    for it in items:
+                        it["license"] = "by-nc"
+                    return FakeResp(payload={"count": 3, "results": items})
+                return FakeResp(body=AUDIO_BYTES, content_type="audio/mpeg")
+
+        out5 = Path(tmp) / "sfx5"
+        f.make_session = lambda: NcSession()
+        rc6 = f.main(["--category", "animals", "--total", "3", "--pages", "1",
+                      "--out", str(out5)])
+        check(rc6 == 3, f"只有 NC 候选时退出码 3（实得 {rc6}）")
+        check(not list((out5 / "animals").glob("*.mp3")), "NC 音频一个都没下")
 
     print("\n全部通过")
     return 0
