@@ -3,12 +3,61 @@
 本文件由 `fetch_openverse.py` 自动生成，请勿手改。
 把本目录的音频随产品分发时，**必须**保留本文件（CC0 除外，但建议保留）。
 
-共 233 条音效。
+共 313 条音效。
 
-## CC0 1.0（公共领域贡献，可自由商用与再分发）（157 条）
+## CC0 1.0（公共领域贡献，可自由商用与再分发）（206 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
+| `sfx/ambience/freesound-05cb0707-7e97-40a5-9b94-f2965bae572a__water-river-stream-close-nearby-bright-fast-good.mp3` | water river stream close nearby bright fast good detail.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/637959) |
+| `sfx/ambience/freesound-1538de86-9785-4a42-a0dd-84e0d81d294b__quiet-forest-ambience-some-distant-birds.mp3` | Quiet forest ambience, some distant birds | fthgurdy | [freesound](https://freesound.org/people/fthgurdy/sounds/528951) |
+| `sfx/ambience/freesound-166449d3-2ad9-4f48-bbc1-e15887464a56__fire-crackling-01-wav.mp3` | Fire Crackling 01.wav | kingsrow | [freesound](https://freesound.org/people/kingsrow/sounds/181563) |
+| `sfx/ambience/freesound-2e94f4ea-98c4-45a2-81df-ca291206232e__active-river-stream.mp3` | Active River/Stream | Qdrophenia | [freesound](https://freesound.org/people/Qdrophenia/sounds/262215) |
+| `sfx/ambience/freesound-393964fe-9172-4ae6-916a-ddc7b8c99d86__children-playing.mp3` | children playing | goldkelchen | [freesound](https://freesound.org/people/goldkelchen/sounds/371377) |
+| `sfx/ambience/freesound-3991ebc0-507b-405e-acff-8d37ed510540__crowd-talking-in-restaurant-eye-amsterdam.mp3` | Crowd talking in Restaurant Eye, Amsterdam | hz37 | [freesound](https://freesound.org/people/hz37/sounds/369496) |
+| `sfx/ambience/freesound-3dbda378-3a7f-4a54-abb3-c8e6d5ba4f58__crowd-talking-murmur.mp3` | Crowd talking / murmur | trezz77 | [freesound](https://freesound.org/people/trezz77/sounds/546676) |
+| `sfx/ambience/freesound-3ffaa3c2-6946-4af1-83f2-cc1fc6e63c32__gentle-ocean-waves-birdsong-and-gull-wav.mp3` | Gentle ocean waves birdsong and gull.WAV | jackmichaelking | [freesound](https://freesound.org/people/jackmichaelking/sounds/518637) |
+| `sfx/ambience/freesound-46b9438c-321b-430e-9007-848d13dd4a12__schoolyard-wav.mp3` | schoolyard.wav | cognito perceptu | [freesound](https://freesound.org/people/cognito%20perceptu/sounds/17973) |
+| `sfx/ambience/freesound-477037c9-a645-4f97-9b61-fc17b1816f78__people-talking-at-cafe-ambience.mp3` | People talking at cafe ambience | priesjensen | [freesound](https://freesound.org/people/priesjensen/sounds/482990) |
+| `sfx/ambience/freesound-48505c77-bda1-451a-9658-f4774a96c21d__cafeteria-mp3.mp3` | Cafeteria.mp3 | GaryQ | [freesound](https://freesound.org/people/GaryQ/sounds/128291) |
+| `sfx/ambience/freesound-4dad4ae8-02bb-41ad-b7ee-1c104117182b__a-small-fire-crackling.mp3` | A Small Fire Crackling | ExplosiveTamale | [freesound](https://freesound.org/people/ExplosiveTamale/sounds/448361) |
+| `sfx/ambience/freesound-4fe087a3-57ab-4c21-a1fe-90e12be04adb__city-street-construction.mp3` | City Street Construction | tode_vole | [freesound](https://freesound.org/people/tode_vole/sounds/396340) |
+| `sfx/ambience/freesound-5495e786-b0f1-4e2d-9ab3-23e83eac5e45__countryside-at-the-night-crickets.mp3` | Countryside at the night crickets | Martin.Sadoux | [freesound](https://freesound.org/people/Martin.Sadoux/sounds/422582) |
+| `sfx/ambience/freesound-57d7df52-e346-4783-8237-0b7ad38e765f__crowd-int-medium-busy-restaurant-at-entrance-mon.mp3` | crowd int medium busy restaurant at entrance Montreal, Canada.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/455718) |
+| `sfx/ambience/freesound-69fab4b2-2ed8-42eb-a84b-90f38a007552__ambience-german-city-street.mp3` | Ambience: German City Street | Sheyvan | [freesound](https://freesound.org/people/Sheyvan/sounds/524846) |
+| `sfx/ambience/freesound-6bc8401a-2a40-4cf5-a2e9-4dc3cf07345f__ocean-waves-01.mp3` | ocean waves 01 | rucisko | [freesound](https://freesound.org/people/rucisko/sounds/164767) |
+| `sfx/ambience/freesound-6d19b898-2ccd-4d64-a7f5-13b6567f4401__crowd-talking-quietly-stadium-mp3.mp3` | Crowd Talking Quietly Stadium.mp3 | FunWithSound | [freesound](https://freesound.org/people/FunWithSound/sounds/381373) |
+| `sfx/ambience/freesound-79b7d9cd-51c6-4064-b66e-5f432cd30fb3__thunder.mp3` | Thunder | Fission9 | [freesound](https://freesound.org/people/Fission9/sounds/465314) |
+| `sfx/ambience/freesound-79e0c185-0c0a-426f-92c5-dcc644f8e41b__office-ambience.mp3` | office ambience | ninovisalli | [freesound](https://freesound.org/people/ninovisalli/sounds/457258) |
+| `sfx/ambience/freesound-7a2bd1c8-5321-4f65-b6ed-2d0b8c38829b__crowd-at-cafeteria.mp3` | Crowd at Cafeteria | sonically_sound | [freesound](https://freesound.org/people/sonically_sound/sounds/625112) |
+| `sfx/ambience/freesound-802d0bcc-554a-46b1-8b98-0dff8bcb0e1f__venditori-campo-de-fiori-l-wav.mp3` | Venditori Campo de fiori .L.wav | lollosound | [freesound](https://freesound.org/people/lollosound/sounds/159614) |
+| `sfx/ambience/freesound-84c05bf4-7cbd-4cf7-b59e-a866b9862ae3__crowd-int-medium-busy-restaurant-roiduplateau-mo.mp3` | crowd int medium busy restaurant roiduplateau Montreal, Canada.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/453920) |
+| `sfx/ambience/freesound-861dd9d1-d94f-4f85-8030-3fe3a6ec7a57__fire-crackling-01-mp3.mp3` | Fire Crackling 01.mp3 | kingsrow | [freesound](https://freesound.org/people/kingsrow/sounds/182369) |
+| `sfx/ambience/freesound-914bb44e-4396-42e3-b369-b8d5ac5b793c__fire-crackles.mp3` | fire crackles | florianreichelt | [freesound](https://freesound.org/people/florianreichelt/sounds/563766) |
+| `sfx/ambience/freesound-96eea9fb-b01a-437f-b9f6-744f263bcccd__esperaza-market-crowd-binaural-france.mp3` | Esperaza market crowd binaural (France) | Sadiquecat | [freesound](https://freesound.org/people/Sadiquecat/sounds/704777) |
+| `sfx/ambience/freesound-97ba14fd-a1a5-433d-b6f1-04938547deda__room-tone-ventilation-hum-and-whizz-close-up-occ.mp3` | room tone, ventilation hum and whizz, close up, occasional electronic beeping and buzzing.wav | be_a_hero_not_a_patriot | [freesound](https://freesound.org/people/be_a_hero_not_a_patriot/sounds/509476) |
+| `sfx/ambience/freesound-98bdbd38-3b3f-4c7e-9d37-e2c5885c7ad4__20170723-ms-stereo-mountain-forest-ambience.mp3` | 20170723 MS-Stereo: mountain forest ambience | chromakei | [freesound](https://freesound.org/people/chromakei/sounds/398233) |
+| `sfx/ambience/freesound-a2641471-9e80-49d8-be65-ba1a4162c0ca__s13-09-busy-restaurant-walla-very-noisy-crowd-mu.mp3` | S13-09 Busy restaurant walla; very noisy crowd; much laughing; could be bar.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/675179) |
+| `sfx/ambience/freesound-aa8bb5a6-80ee-4128-93e4-f3b5f1511205__river-stream-creek-sound-of-waves-moving-water.mp3` | River, stream, creek, sound of waves, moving water | kentspublicdomain | [freesound](https://freesound.org/people/kentspublicdomain/sounds/325182) |
+| `sfx/ambience/freesound-ad356091-63ed-44cd-a58f-8df66190e337__relaxing-river-stream-running-water-seamless-loo.mp3` | Relaxing river stream running water seamless loop | steaq | [freesound](https://freesound.org/people/steaq/sounds/548767) |
+| `sfx/ambience/freesound-af4c7aef-c083-466b-a536-0743455b4e24__walk-dark-street-experimental-city-street-cars-s.mp3` | Walk dark street - Experimental City Street Cars Synth Electro Drum Thriller Atmo Music Mastered.wav | szegvari | [freesound](https://freesound.org/people/szegvari/sounds/608318) |
+| `sfx/ambience/freesound-b09fd453-95ae-4604-aab2-3b7c5cfb6b95__zen-ocean-waves-ocean-waves-ambience-mp3.mp3` | Zen Ocean Waves,Ocean Waves Ambience.mp3 | INNORECORDS | [freesound](https://freesound.org/people/INNORECORDS/sounds/456899) |
+| `sfx/ambience/freesound-b0fa5253-561b-4f72-bed2-3d1747f31438__campsite-quiet-hut-night-crickets-with-crackling.mp3` | campsite quiet hut night crickets with crackling fire and people sleeping.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/450574) |
+| `sfx/ambience/freesound-b57c9827-d38d-4ae5-86b5-d24e90f79554__hungarian-post-office-ambience-a-busy-day.mp3` | hungarian post office ambience - a busy day | Frigus_XIII | [freesound](https://freesound.org/people/Frigus_XIII/sounds/460082) |
+| `sfx/ambience/freesound-b5b34bb6-e0cd-4b2f-a1e1-5482cd13bfe5__city-street-ambience-wav.mp3` | City Street Ambience.wav | Fester993 | [freesound](https://freesound.org/people/Fester993/sounds/564439) |
+| `sfx/ambience/freesound-bdf9f8fc-f607-4ff5-929c-0d38f6fc6565__thunder-rush-28-july-2021-wav.mp3` | Thunder Rush. 28 July 2021.wav | carthny | [freesound](https://freesound.org/people/carthny/sounds/581491) |
+| `sfx/ambience/freesound-be11d0ff-c13c-44bf-a52d-63a864674213__thunder-storm-wav.mp3` | Thunder Storm.wav | beanogreen | [freesound](https://freesound.org/people/beanogreen/sounds/613973) |
+| `sfx/ambience/freesound-c0194a58-12b2-4cd5-ac8d-809d953463ca__fire-crackling.mp3` | Fire Crackling | hpnguyen52 | [freesound](https://freesound.org/people/hpnguyen52/sounds/166258) |
+| `sfx/ambience/freesound-c2beb759-e6c5-4092-8c67-ab3e08b935f3__busy-bar-ambient-sound.mp3` | Busy bar ambient sound | ericlemans | [freesound](https://freesound.org/people/ericlemans/sounds/261985) |
+| `sfx/ambience/freesound-c48df7a7-3761-4c48-9a86-024496893316__thunder-rain-low-frequencies-4-channel-48khz-wav.mp3` | THUNDER / Rain low frequencies 4-CHANNEL-48kHz.wav | BlueDelta | [freesound](https://freesound.org/people/BlueDelta/sounds/367222) |
+| `sfx/ambience/freesound-cc0cbd99-8270-44bc-980d-26be5d123664__forest-ambience-and-music.mp3` | Forest ambience and music | sad3d | [freesound](https://freesound.org/people/sad3d/sounds/500166) |
+| `sfx/ambience/freesound-cc9bd92a-bea1-4aaf-b31d-4e84d528d24a__playground-children-02.mp3` | Playground children 02 | meisterleise | [freesound](https://freesound.org/people/meisterleise/sounds/353254) |
+| `sfx/ambience/freesound-ccebe600-e9db-4ac3-99a8-661121c6e6a5__ocean-waves-between-rocks.mp3` | ocean waves between rocks | Yoyodaman234 | [freesound](https://freesound.org/people/Yoyodaman234/sounds/331224) |
+| `sfx/ambience/freesound-dffb45c8-7f02-4357-8307-e2907f2baf7b__children1-mp3.mp3` | children1.mp3 | yacou | [freesound](https://freesound.org/people/yacou/sounds/190894) |
+| `sfx/ambience/freesound-e728bde8-2aa7-438c-b281-eb99b91c11e1__city-street-ambience-night-florence-italy-01.mp3` | City Street Ambience Night [Florence - Italy] 01 | Skjor1 | [freesound](https://freesound.org/people/Skjor1/sounds/321774) |
+| `sfx/ambience/freesound-f3e4feab-1136-4d3c-bd6c-bc17bb3d04c0__crowd-int-medium-busy-restaurant-montreal-canada.mp3` | crowd int medium busy restaurant Montreal, Canada.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/455719) |
+| `sfx/ambience/freesound-f817c46f-2949-4037-9866-7908ec702f9f__forest-ambience-constant-breeze-flac.mp3` | forest ambience constant breeze.flac | kyles | [freesound](https://freesound.org/people/kyles/sounds/637559) |
+| `sfx/ambience/freesound-f9709a97-9681-47a0-b37b-b3477c829971__night-crickets-almargem-wav.mp3` | Night crickets @ Almargem.wav | Refrain | [freesound](https://freesound.org/people/Refrain/sounds/265539) |
 | `sfx/animals/freesound-050b7ae7-b084-432c-8da2-b8d4dbb28838__chickens-clucking-and-rooster-with-cockadoodledo.mp3` | Chickens clucking and rooster with cockadoodledoo.wav | evsecrets | [freesound](https://freesound.org/people/evsecrets/sounds/346961) |
 | `sfx/animals/freesound-070d373e-222f-4144-aaf2-79afba63f7a4__wooden-frog-croaks.mp3` | Wooden Frog 'Croaks' | astriferal | [freesound](https://freesound.org/people/astriferal/sounds/515862) |
 | `sfx/animals/freesound-0b45328c-18c1-4cf5-963b-9176f00e9a3d__chicken-clucking-2.mp3` | Chicken clucking 2 | MBPL | [freesound](https://freesound.org/people/MBPL/sounds/668804) |
@@ -167,10 +216,41 @@
 | `sfx/traffic/freesound-f60deb8a-0e36-4ac6-ac87-8855df52194a__airplane-flyover-mp3.mp3` | AIRPLANE FLYOVER.mp3 | tubbers | [freesound](https://freesound.org/people/tubbers/sounds/211870) |
 | `sfx/traffic/freesound-fb57293c-b519-4a86-83a5-ad9a9bfd05f9__traffic-2-bus-passing.mp3` | Traffic 2, bus passing | giddster | [freesound](https://freesound.org/people/giddster/sounds/336648) |
 
-## CC BY（需署名）（76 条）
+## CC BY（需署名）（107 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
+| `sfx/ambience/freesound-1101c061-5fca-4237-abb7-457d89560544__street-ambience-1-wav.mp3` | STREET AMBIENCE 1.wav | vedas | [freesound](https://freesound.org/people/vedas/sounds/73278) |
+| `sfx/ambience/freesound-20b6e0bd-c8c8-4001-83e5-3a31221c55bf__1288-rimbis-trumpet-sw-tmc-57-a2-aif.mp3` | 1288 RIMBIS-TRUMPET-SW-TMc 57 A2.aif | The_Sample_Workshop | [freesound](https://freesound.org/people/The_Sample_Workshop/sounds/629693) |
+| `sfx/ambience/freesound-29002c07-f66f-43f5-a7e7-03199739226c__ambience-children-playing-distant-a-wav.mp3` | Ambience, Children Playing, Distant, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/398160) |
+| `sfx/ambience/freesound-2e0fc895-6ece-44b2-9bf0-1d856ee000a5__ambience-restaurant-wav.mp3` | Ambience restaurant.wav | Yolande180138 | [freesound](https://freesound.org/people/Yolande180138/sounds/445711) |
+| `sfx/ambience/freesound-2f85421a-d821-41d9-9fae-da7902984607__amb-ghana-night-crickets-lb-wav.mp3` | AMB Ghana Night Crickets LB.wav | daverose | [freesound](https://freesound.org/people/daverose/sounds/128856) |
+| `sfx/ambience/freesound-3699ec1f-66ce-46f7-bd20-717aa8b139bd__indoor-crowd-talking-arabic-chatting-wav.mp3` | Indoor Crowd talking arabic chatting.WAV | The_Sound_Side | [freesound](https://freesound.org/people/The_Sound_Side/sounds/345739) |
+| `sfx/ambience/freesound-42b9bf36-ae00-4dc1-bc81-4178adc48228__roomtone-emptyclassroom-01-short-130626-02-wav.mp3` | RoomTone EmptyClassRoom 01 SHORT 130626_02.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/212202) |
+| `sfx/ambience/freesound-511f8f14-0209-4946-8a17-bce714284c56__the-rain-falls-against-the-parasol.mp3` | The rain falls against the parasol | straget | [freesound](https://freesound.org/people/straget/sounds/531947) |
+| `sfx/ambience/freesound-646c8295-f605-433a-ae64-89d196594ca1__wind-through-trees-3b.mp3` | Wind Through Trees 3b | spoonbender | [freesound](https://freesound.org/people/spoonbender/sounds/244942) |
+| `sfx/ambience/freesound-656c3ba2-98e6-42e0-9f70-ce04fcbd1c57__ambience-creepy-wind-a-wav.mp3` | Ambience, Creepy Wind, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/413549) |
+| `sfx/ambience/freesound-6b072076-066b-45b6-9695-367a6260c96d__rain-moderate-c-wav.mp3` | Rain, Moderate, C.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/401275) |
+| `sfx/ambience/freesound-705c8e0f-43e7-4193-9620-0365b5d80aea__1288-rimbis-trumpet-sw-tmc-30-f-0-aif.mp3` | 1288 RIMBIS-TRUMPET-SW-TMc 30 F#0.aif | The_Sample_Workshop | [freesound](https://freesound.org/people/The_Sample_Workshop/sounds/629681) |
+| `sfx/ambience/freesound-7cb858c1-1a53-45cf-805d-8099347e260c__rain-moderate-a-wav.mp3` | Rain, Moderate, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/401277) |
+| `sfx/ambience/freesound-8e03e8b6-cd55-4e68-b764-4574248492f9__ambience-wind-chimes-a-wav.mp3` | Ambience, Wind Chimes, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/353501) |
+| `sfx/ambience/freesound-93770698-eddd-4d2a-a799-b3fad25eeac7__lebanese-arab-market-busy-people-traffic-music-w.mp3` | Lebanese Arab Market busy people traffic music .wav | The_Sound_Side | [freesound](https://freesound.org/people/The_Sound_Side/sounds/262231) |
+| `sfx/ambience/freesound-a11980b3-88a6-41c5-b89a-029d1551b7e1__courthouse-lobby-ambience-aif.mp3` | courthouse lobby ambience.aif | Tomlija | [freesound](https://freesound.org/people/Tomlija/sounds/101237) |
+| `sfx/ambience/freesound-a1f48c1a-c4bf-4c7a-bfae-6f2bc4ddb7d0__ambience-busy-office-call-center-wav.mp3` | Ambience - Busy office-call center.wav | dnlburnett | [freesound](https://freesound.org/people/dnlburnett/sounds/335711) |
+| `sfx/ambience/freesound-a91349d2-117c-403b-ba98-c98d8c6e21df__joki-vesi-solisee-ja-kohisee-river-stream-floati.mp3` | Joki, vesi solisee ja kohisee / River, stream floating, gurgle an babble | YleArkisto | [freesound](https://freesound.org/people/YleArkisto/sounds/322623) |
+| `sfx/ambience/freesound-b4720746-5b59-473b-817b-e62adbd6abb3__portobetter-mp3.mp3` | portobetter.mp3 | barredowl | [freesound](https://freesound.org/people/barredowl/sounds/18780) |
+| `sfx/ambience/freesound-b731d37f-fe04-4fd2-94dd-60cd60213266__1288-rimbis-trumpet-sw-tmc-9-a-2-aif.mp3` | 1288 RIMBIS-TRUMPET-SW-TMc 9 A-2.aif | The_Sample_Workshop | [freesound](https://freesound.org/people/The_Sample_Workshop/sounds/629684) |
+| `sfx/ambience/freesound-bff1b617-a0d2-400f-95d0-5b6e0c816d13__cafe-boursault-aiff.mp3` | cafe boursault.aiff | milo | [freesound](https://freesound.org/people/milo/sounds/15899) |
+| `sfx/ambience/freesound-ca140a2a-3a50-4a43-b164-27c092949da6__strong-wind-through-leaves-wav.mp3` | Strong Wind through leaves.wav | juskiddink | [freesound](https://freesound.org/people/juskiddink/sounds/81188) |
+| `sfx/ambience/freesound-d1783ad9-7f2c-4ff7-b13d-238ace2dc29e__forest-ambience-danish-wav.mp3` | Forest Ambience Danish.wav | gim-audio | [freesound](https://freesound.org/people/gim-audio/sounds/28646) |
+| `sfx/ambience/freesound-d5e2d580-e510-4f40-bfec-6d7e0ad61c4a__people-crowd-talking-chatting.mp3` | People, Crowd Talking Chatting | FreeToUseSounds | [freesound](https://freesound.org/people/FreeToUseSounds/sounds/414307) |
+| `sfx/ambience/freesound-d6efb4d8-eef2-4e20-81d6-107dd6bd4388__heavy-rain.mp3` | Heavy Rain | lebaston100 | [freesound](https://freesound.org/people/lebaston100/sounds/243627) |
+| `sfx/ambience/freesound-d78f1043-9674-402d-8f62-3a41d4584059__ocean-waves-1-aiff.mp3` | Ocean Waves 1.aiff | gnrja | [freesound](https://freesound.org/people/gnrja/sounds/151706) |
+| `sfx/ambience/freesound-e3c8def5-ca20-4d5e-a0fc-0fcca9e6ab90__1288-rimbis-trumpet-sw-tmc-114-f-7-aif.mp3` | 1288 RIMBIS-TRUMPET-SW-TMc 114 F#7.aif | The_Sample_Workshop | [freesound](https://freesound.org/people/The_Sample_Workshop/sounds/629717) |
+| `sfx/ambience/freesound-e8ab5983-b6b8-4636-8771-0457cf86a6c2__heavy-rain.mp3` | Heavy Rain | lebaston100 | [freesound](https://freesound.org/people/lebaston100/sounds/243628) |
+| `sfx/ambience/freesound-eb302974-ce6b-42c5-8677-3ba1f0352433__night-cricket-sound-wav.mp3` | night cricket sound.wav | stebanqui | [freesound](https://freesound.org/people/stebanqui/sounds/522621) |
+| `sfx/ambience/freesound-f663e790-0457-46bc-9f79-e8ac718ebb6e__thunder-tube-large-hit-a-h1-wav.mp3` | Thunder Tube, Large, Hit, A (H1).wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/411231) |
+| `sfx/ambience/freesound-fd31da2c-4bbf-43a9-8e4c-8a14e100a147__wind-realistic-a-wav.mp3` | Wind, Realistic, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/405561) |
 | `sfx/animals/freesound-06ffb160-48cf-4706-be5b-45e732c7ec4b__hoot-owl2-mp3.mp3` | Hoot Owl2.mp3 | CGEffex | [freesound](https://freesound.org/people/CGEffex/sounds/92640) |
 | `sfx/animals/freesound-14b297b9-12e9-466a-b81b-859e31dd0208__giant-wolf-howl.mp3` | Giant Wolf Howl | NaturesTemper | [freesound](https://freesound.org/people/NaturesTemper/sounds/712068) |
 | `sfx/animals/freesound-22f52060-8d94-4c00-873f-7b6be36c7804__sheep-bleats-02-160830-0957-wav.mp3` | sheep bleats 02 160830_0957.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/360547) |
