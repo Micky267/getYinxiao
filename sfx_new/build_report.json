@@ -235,6 +235,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-0a88f8e3-ad73-4834-a547-4c578fc5cd14__rooster-crows-2-times-wav.mp3",
+  "out_file": "rooster-crows-2-times-wav_freesound-0a88f8e3-ad73-4834-a547-4c578fc5cd14_.mp3",
+  "audible": 12.6,
+  "raw": 14.58,
+  "out": 6.0,
+  "action": "cut6"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-0b029dc9-9484-4761-b852-2960cd78d6e5__donkey-braying-call-field-recording.mp3",
   "out_file": "donkey-braying-call-field-recording_freesound-0b029dc9-9484-4761-b852-2960cd78d6e5_.mp3",
   "audible": 15.38,
@@ -685,6 +694,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-24827984-4b81-4b23-a6f3-43bde55b821b__sheep-bleats-002-wav.mp3",
+  "out_file": "sheep-bleats-002-wav_freesound-24827984-4b81-4b23-a6f3-43bde55b821b_.mp3",
+  "audible": 2.02,
+  "raw": 2.15,
+  "out": 2.02,
+  "action": "trim"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-24a809d3-a92c-4420-a0c7-5adf9ad21b65__bat-like-monster-sonar-click-wav.mp3",
   "out_file": "bat-like-monster-sonar-click-wav_freesound-24a809d3-a92c-4420-a0c7-5adf9ad21b65_.mp3",
   "audible": 5.12,
@@ -817,6 +835,15 @@
   "raw": 1.12,
   "out": 0.94,
   "action": "trim"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-2d2e47d7-830d-4467-868b-e1d0957ba3d5__rooster-crowing-very-close-wav.mp3",
+  "out_file": "rooster-crowing-very-close-wav_freesound-2d2e47d7-830d-4467-868b-e1d0957ba3d5_.mp3",
+  "audible": 11.23,
+  "raw": 13.79,
+  "out": 6.0,
+  "action": "cut6"
  },
  {
   "cat": "animals",
@@ -1099,6 +1126,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-430f9004-198e-4ae8-81b1-38a7ff28623c__new-cat-meow-1.mp3",
+  "out_file": "new-cat-meow-1_freesound-430f9004-198e-4ae8-81b1-38a7ff28623c_.mp3",
+  "audible": 0.9,
+  "raw": 0.92,
+  "out": 0.9,
+  "action": "keep"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-4362b0eb-11e6-4ad5-9f7c-f6f23474af63__turkey-gobble-96khz-wav.mp3",
   "out_file": "turkey-gobble-96khz-wav_freesound-4362b0eb-11e6-4ad5-9f7c-f6f23474af63_.mp3",
   "audible": 1.0,
@@ -1267,6 +1303,15 @@
   "raw": 2.44,
   "out": 2.42,
   "action": "keep"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-4a7e617a-78e0-4f4b-b5f4-5e3a0ca2ddf8__dog-bark.mp3",
+  "out_file": "dog-bark_freesound-4a7e617a-78e0-4f4b-b5f4-5e3a0ca2ddf8_.mp3",
+  "audible": 4.38,
+  "raw": 4.5,
+  "out": 4.38,
+  "action": "trim"
  },
  {
   "cat": "animals",
@@ -1528,6 +1573,15 @@
   "raw": 6.53,
   "out": 3.64,
   "action": "trim"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-5cc1bd31-c694-44ab-934d-2fe7e804e7d1__dog-barks.mp3",
+  "out_file": "dog-barks_freesound-5cc1bd31-c694-44ab-934d-2fe7e804e7d1_.mp3",
+  "audible": 7.02,
+  "raw": 10.07,
+  "out": 6.0,
+  "action": "cut6"
  },
  {
   "cat": "animals",
@@ -2107,6 +2161,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-83246a43-d389-4e6e-8cc4-a516024d3b31__sheep-bleats-003-wav.mp3",
+  "out_file": "sheep-bleats-003-wav_freesound-83246a43-d389-4e6e-8cc4-a516024d3b31_.mp3",
+  "audible": 2.92,
+  "raw": 2.95,
+  "out": 2.92,
+  "action": "keep"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-83772cec-0c0a-420c-9be8-91021dd4f3cc__wolfs-wav.mp3",
   "out_file": "wolfs-wav_freesound-83772cec-0c0a-420c-9be8-91021dd4f3cc_.mp3",
   "audible": 36.44,
@@ -2140,6 +2203,15 @@
   "raw": 16.9,
   "out": 6.0,
   "action": "cut6"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-858a0c89-c61c-4780-9084-45653ae40afc__snort-wav.mp3",
+  "out_file": "snort-wav_freesound-858a0c89-c61c-4780-9084-45653ae40afc_.mp3",
+  "audible": 3.32,
+  "raw": 3.36,
+  "out": 3.32,
+  "action": "keep"
  },
  {
   "cat": "animals",
@@ -2230,6 +2302,15 @@
   "raw": 32.0,
   "out": 6.0,
   "action": "cut6"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-8c2d160a-0714-4ec5-9fa3-7988244d5f09__pig-ogg.mp3",
+  "out_file": "pig-ogg_freesound-8c2d160a-0714-4ec5-9fa3-7988244d5f09_.mp3",
+  "audible": 1.18,
+  "raw": 1.36,
+  "out": 1.18,
+  "action": "trim"
  },
  {
   "cat": "animals",
@@ -2553,6 +2634,15 @@
   "audible": 0.94,
   "raw": 0.95,
   "out": 0.94,
+  "action": "keep"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-a3a75eda-8910-4179-8093-54d5c12a4e56__cat-meow-ii.mp3",
+  "out_file": "cat-meow-ii_freesound-a3a75eda-8910-4179-8093-54d5c12a4e56_.mp3",
+  "audible": 0.8,
+  "raw": 0.85,
+  "out": 0.8,
   "action": "keep"
  },
  {
@@ -2917,6 +3007,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-b92e0a1b-b6a6-4fef-bd74-6b593d465f5f__pig-chewing-and-grunting-01-flac.mp3",
+  "out_file": "pig-chewing-and-grunting-01-flac_freesound-b92e0a1b-b6a6-4fef-bd74-6b593d465f5f_.mp3",
+  "audible": 5.41,
+  "raw": 5.41,
+  "out": 5.41,
+  "action": "keep"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-ba5f7cba-c15c-48bd-a20c-1e24ebe82428__deer-chucker-call-s.mp3",
   "out_file": "deer-chucker-call-s_freesound-ba5f7cba-c15c-48bd-a20c-1e24ebe82428_.mp3",
   "audible": 2.98,
@@ -3160,6 +3259,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-c9bbbf35-6048-4cd2-8ef7-fa0752b16188__cat-meow.mp3",
+  "out_file": "cat-meow_freesound-c9bbbf35-6048-4cd2-8ef7-fa0752b16188_.mp3",
+  "audible": 3.14,
+  "raw": 3.25,
+  "out": 3.14,
+  "action": "trim"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-ca28d595-c064-4e65-bf62-ba080429e6af__dragon-roar-1-wav.mp3",
   "out_file": "dragon-roar-1-wav_freesound-ca28d595-c064-4e65-bf62-ba080429e6af_.mp3",
   "audible": 1.92,
@@ -3364,6 +3472,15 @@
   "raw": 38.07,
   "out": 6.0,
   "action": "cut6"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-d382a5ae-61e3-42f6-b5df-e0412c508f07__rooster-crows-in-a-farm.mp3",
+  "out_file": "rooster-crows-in-a-farm_freesound-d382a5ae-61e3-42f6-b5df-e0412c508f07_.mp3",
+  "audible": 2.16,
+  "raw": 2.74,
+  "out": 2.16,
+  "action": "trim"
  },
  {
   "cat": "animals",
@@ -3592,6 +3709,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-e5dfe81e-fa59-44d4-8674-7d05fd2945f0__dog-bark.mp3",
+  "out_file": "dog-bark_freesound-e5dfe81e-fa59-44d4-8674-7d05fd2945f0_.mp3",
+  "audible": 35.9,
+  "raw": 37.51,
+  "out": 6.0,
+  "action": "cut6"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-e5fb5fc0-cc1f-4eb5-b88c-c57afe1c9ef0__hooves-hard-muddy-surface-layer-08.mp3",
   "out_file": "hooves-hard-muddy-surface-layer-08_freesound-e5fb5fc0-cc1f-4eb5-b88c-c57afe1c9ef0_.mp3",
   "audible": 13.46,
@@ -3727,6 +3853,15 @@
  },
  {
   "cat": "animals",
+  "src": "freesound-eec552bd-368e-4007-82ed-9bde7d9f6a52__sheep-bleats-009-wav.mp3",
+  "out_file": "sheep-bleats-009-wav_freesound-eec552bd-368e-4007-82ed-9bde7d9f6a52_.mp3",
+  "audible": 2.24,
+  "raw": 2.27,
+  "out": 2.24,
+  "action": "keep"
+ },
+ {
+  "cat": "animals",
   "src": "freesound-ef1c4433-f1e6-4515-a5d2-6940ae0361d9__dragon-roar.mp3",
   "out_file": "dragon-roar_freesound-ef1c4433-f1e6-4515-a5d2-6940ae0361d9_.mp3",
   "audible": 2.7,
@@ -3758,6 +3893,15 @@
   "out_file": "s38-01-man-eaten-by-alligator-screams-wilhelm-sc_freesound-f0b8632c-b327-4634-a477-a79ea4ae87c1_.mp3",
   "audible": 36.62,
   "raw": 39.28,
+  "out": 6.0,
+  "action": "cut6"
+ },
+ {
+  "cat": "animals",
+  "src": "freesound-f2304410-0217-46c7-9cc0-6f2eede58cf8__g38-12-horse-whinnies-wav.mp3",
+  "out_file": "g38-12-horse-whinnies-wav_freesound-f2304410-0217-46c7-9cc0-6f2eede58cf8_.mp3",
+  "audible": 34.42,
+  "raw": 35.0,
   "out": 6.0,
   "action": "cut6"
  },
@@ -5824,6 +5968,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-04feb626-352a-46c3-bbab-80bbbc9aa8c2__knock-on-door-wood-knocking-3-times-on-wood-mp3.mp3",
+  "out_file": "knock-on-door-wood-knocking-3-times-on-wood-mp3_freesound-04feb626-352a-46c3-bbab-80bbbc9aa8c2_.mp3",
+  "audible": 0.64,
+  "raw": 1.61,
+  "out": 0.64,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-0548dcb8-4c49-4ac9-8f7a-2e91c6f152ca__paper-rustling-3.mp3",
   "out_file": "paper-rustling-3_freesound-0548dcb8-4c49-4ac9-8f7a-2e91c6f152ca_.mp3",
   "audible": 24.78,
@@ -5851,6 +6004,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-08fdbe93-e12f-4ada-ac8a-ca6baa5f92de__car-accelerate-stop-turn-off-door-open-and-close.mp3",
+  "out_file": "car-accelerate-stop-turn-off-door-open-and-close_freesound-08fdbe93-e12f-4ada-ac8a-ca6baa5f92de_.mp3",
+  "audible": 15.7,
+  "raw": 16.52,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "life",
   "src": "freesound-091cb5b3-4a03-478a-a1fe-ad8cc0ff4a7c__zipper-unzip-1-fast-wav.mp3",
   "out_file": "zipper-unzip-1-fast-wav_freesound-091cb5b3-4a03-478a-a1fe-ad8cc0ff4a7c_.mp3",
   "audible": 0.55,
@@ -5869,6 +6031,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-09a41202-f9af-4d81-b678-1219105ff7b3__metal-elevator-door-close.mp3",
+  "out_file": "metal-elevator-door-close_freesound-09a41202-f9af-4d81-b678-1219105ff7b3_.mp3",
+  "audible": 1.52,
+  "raw": 3.37,
+  "out": 1.52,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-0dbacb17-d312-4dc3-8c73-9f8891909584__shot-glass-clink-toast-wav.mp3",
   "out_file": "shot-glass-clink-toast-wav_freesound-0dbacb17-d312-4dc3-8c73-9f8891909584_.mp3",
   "audible": 17.28,
@@ -5884,6 +6055,15 @@
   "raw": 0.61,
   "out": 0.61,
   "action": "keep"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-170d3a88-67fe-4e92-b8f1-4373daaf5f6b__water-pour-into-glass-near-nm-wav.mp3",
+  "out_file": "water-pour-into-glass-near-nm-wav_freesound-170d3a88-67fe-4e92-b8f1-4373daaf5f6b_.mp3",
+  "audible": 13.9,
+  "raw": 14.86,
+  "out": 10.0,
+  "action": "cut10"
  },
  {
   "cat": "life",
@@ -5959,6 +6139,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-227deab9-46a0-4cba-b1ad-976bdcb24a4e__knocking-on-door.mp3",
+  "out_file": "knocking-on-door_freesound-227deab9-46a0-4cba-b1ad-976bdcb24a4e_.mp3",
+  "audible": 6.16,
+  "raw": 7.05,
+  "out": 6.16,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-2280cf97-5209-4da5-a927-42f56b24d854__paper-rustle.mp3",
   "out_file": "paper-rustle_freesound-2280cf97-5209-4da5-a927-42f56b24d854_.mp3",
   "audible": 0.42,
@@ -5992,6 +6181,15 @@
   "raw": 3.0,
   "out": 1.62,
   "action": "trim"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-25829741-a698-4432-8388-6a391b09e26e__water-pour-and-drink.mp3",
+  "out_file": "water-pour-and-drink_freesound-25829741-a698-4432-8388-6a391b09e26e_.mp3",
+  "audible": 25.1,
+  "raw": 25.89,
+  "out": 10.0,
+  "action": "cut10"
  },
  {
   "cat": "life",
@@ -6046,6 +6244,15 @@
   "raw": 13.02,
   "out": 10.0,
   "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-2c1feb6f-33e5-4ec2-8a22-f6d0cf008b9b__front-door-open-and-close-wav.mp3",
+  "out_file": "front-door-open-and-close-wav_freesound-2c1feb6f-33e5-4ec2-8a22-f6d0cf008b9b_.mp3",
+  "audible": 3.94,
+  "raw": 3.94,
+  "out": 3.94,
+  "action": "keep"
  },
  {
   "cat": "life",
@@ -6148,6 +6355,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-384375da-edab-40f8-bb6c-25d82083c1f9__wooden-door-opening-and-closing-with-key.mp3",
+  "out_file": "wooden-door-opening-and-closing-with-key_freesound-384375da-edab-40f8-bb6c-25d82083c1f9_.mp3",
+  "audible": 4.6,
+  "raw": 7.04,
+  "out": 4.6,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-39e8de14-1f16-4a21-baef-1eca318ac275__keyboard-typing-tapping-wav.mp3",
   "out_file": "keyboard-typing-tapping-wav_freesound-39e8de14-1f16-4a21-baef-1eca318ac275_.mp3",
   "audible": 3.86,
@@ -6161,6 +6377,15 @@
   "out_file": "toilet-flush-lavatory-flushing_freesound-3a0f8e6e-16d9-4faa-8332-afe4661aa95c_.mp3",
   "audible": 10.92,
   "raw": 11.12,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-3b75eba5-e452-4f68-9a7f-ad7d12292413__keys-jingling-door-unlock.mp3",
+  "out_file": "keys-jingling-door-unlock_freesound-3b75eba5-e452-4f68-9a7f-ad7d12292413_.mp3",
+  "audible": 16.08,
+  "raw": 16.17,
   "out": 10.0,
   "action": "cut10"
  },
@@ -6184,6 +6409,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-3d43aff7-d47e-4016-b0ab-dfc202e3d1f7__van-sliding-door-close.mp3",
+  "out_file": "van-sliding-door-close_freesound-3d43aff7-d47e-4016-b0ab-dfc202e3d1f7_.mp3",
+  "audible": 1.82,
+  "raw": 2.18,
+  "out": 1.82,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-3d8244bd-055f-41b4-88f8-c8e9cc47899d__squeaky-door-opened-quickly-wav.mp3",
   "out_file": "squeaky-door-opened-quickly-wav_freesound-3d8244bd-055f-41b4-88f8-c8e9cc47899d_.mp3",
   "audible": 2.5,
@@ -6199,6 +6433,15 @@
   "raw": 21.33,
   "out": 10.0,
   "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-3ef99320-d9e8-4746-ab65-5f2629f713c9__knocking-on-door.mp3",
+  "out_file": "knocking-on-door_freesound-3ef99320-d9e8-4746-ab65-5f2629f713c9_.mp3",
+  "audible": 0.99,
+  "raw": 0.99,
+  "out": 0.99,
+  "action": "keep"
  },
  {
   "cat": "life",
@@ -6400,6 +6643,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-59ad88e2-5403-47d1-9dcb-66e37cbc4a06__coffee-maker-water-pour-steam-hiss-aif.mp3",
+  "out_file": "coffee-maker-water-pour-steam-hiss-aif_freesound-59ad88e2-5403-47d1-9dcb-66e37cbc4a06_.mp3",
+  "audible": 9.04,
+  "raw": 9.71,
+  "out": 9.04,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-5a4dbe26-51c0-4632-b40c-a26a3c89f2e5__keys-jingling.mp3",
   "out_file": "keys-jingling_freesound-5a4dbe26-51c0-4632-b40c-a26a3c89f2e5_.mp3",
   "audible": 13.32,
@@ -6454,6 +6706,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-618a909c-a22d-4384-a210-ade466a73ca9__house-keys-jingling.mp3",
+  "out_file": "house-keys-jingling_freesound-618a909c-a22d-4384-a210-ade466a73ca9_.mp3",
+  "audible": 2.96,
+  "raw": 3.14,
+  "out": 2.96,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
   "src": "freesound-64a65924-e435-46ad-9c8d-067b0c0a834d__zipper-regular-pull-02.mp3",
   "out_file": "zipper-regular-pull-02_freesound-64a65924-e435-46ad-9c8d-067b0c0a834d_.mp3",
   "audible": 0.8,
@@ -6487,6 +6748,15 @@
   "raw": 6.14,
   "out": 5.2,
   "action": "trim"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-68e7127a-cf25-4ac9-9a46-81195c081148__bedroom-door-closing.mp3",
+  "out_file": "bedroom-door-closing_freesound-68e7127a-cf25-4ac9-9a46-81195c081148_.mp3",
+  "audible": 3.0,
+  "raw": 3.0,
+  "out": 3.0,
+  "action": "keep"
  },
  {
   "cat": "life",
@@ -6676,6 +6946,15 @@
   "raw": 16.04,
   "out": 10.0,
   "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-87a6ca73-f44f-44ad-b751-c3d04bac3085__sliding-wooden-door-close-mic-follow-door-scrape.mp3",
+  "out_file": "sliding-wooden-door-close-mic-follow-door-scrape_freesound-87a6ca73-f44f-44ad-b751-c3d04bac3085_.mp3",
+  "audible": 3.2,
+  "raw": 3.2,
+  "out": 3.2,
+  "action": "keep"
  },
  {
   "cat": "life",
@@ -6877,6 +7156,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-97ec193c-5970-4938-9a36-bc78c7266d1a__water-pour-dump-from-bucket-onto-street-and-into.mp3",
+  "out_file": "water-pour-dump-from-bucket-onto-street-and-into_freesound-97ec193c-5970-4938-9a36-bc78c7266d1a_.mp3",
+  "audible": 28.66,
+  "raw": 28.66,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "life",
   "src": "freesound-9af5e51e-c94e-42d5-892f-50d10f1108f1__keys-jingling.mp3",
   "out_file": "keys-jingling_freesound-9af5e51e-c94e-42d5-892f-50d10f1108f1_.mp3",
   "audible": 8.34,
@@ -7007,6 +7295,15 @@
   "out_file": "kettle-whistle_freesound-a8917b6c-8cdd-46d1-b9ef-610ad2b5e767_.mp3",
   "audible": 12.8,
   "raw": 13.77,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-a8de12ed-4cd4-4056-a64a-a6a291193f23__closet-slide-door-open-and-close.mp3",
+  "out_file": "closet-slide-door-open-and-close_freesound-a8de12ed-4cd4-4056-a64a-a6a291193f23_.mp3",
+  "audible": 23.56,
+  "raw": 24.24,
   "out": 10.0,
   "action": "cut10"
  },
@@ -7206,6 +7503,15 @@
   "audible": 1.88,
   "raw": 3.67,
   "out": 1.88,
+  "action": "trim"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-c534f181-f2d6-4db7-8a38-90db37c739ad__keys-jingling.mp3",
+  "out_file": "keys-jingling_freesound-c534f181-f2d6-4db7-8a38-90db37c739ad_.mp3",
+  "audible": 4.08,
+  "raw": 5.25,
+  "out": 4.08,
   "action": "trim"
  },
  {
@@ -7453,6 +7759,15 @@
  },
  {
   "cat": "life",
+  "src": "freesound-e5e2127c-3100-44ef-9a1e-fb00a052260d__keys-jingle-light-wav.mp3",
+  "out_file": "keys-jingle-light-wav_freesound-e5e2127c-3100-44ef-9a1e-fb00a052260d_.mp3",
+  "audible": 5.7,
+  "raw": 5.75,
+  "out": 5.7,
+  "action": "keep"
+ },
+ {
+  "cat": "life",
   "src": "freesound-e6882b99-80b8-4f7a-9310-7a03db344e2b__nice-simple-knock-on-door.mp3",
   "out_file": "nice-simple-knock-on-door_freesound-e6882b99-80b8-4f7a-9310-7a03db344e2b_.mp3",
   "audible": 1.5,
@@ -7612,6 +7927,15 @@
   "raw": 11.48,
   "out": 10.0,
   "action": "cut10"
+ },
+ {
+  "cat": "life",
+  "src": "freesound-f864bf04-b7ab-409d-a3f6-bab5165d6ab8__hard-knocking-metal-door.mp3",
+  "out_file": "hard-knocking-metal-door_freesound-f864bf04-b7ab-409d-a3f6-bab5165d6ab8_.mp3",
+  "audible": 1.64,
+  "raw": 1.66,
+  "out": 1.64,
+  "action": "keep"
  },
  {
   "cat": "life",
@@ -8101,6 +8425,15 @@
  },
  {
   "cat": "ambience",
+  "src": "freesound-60aa8e98-8b73-4be4-964e-665a3b2c81fd__heavy-rain-in-the-city.mp3",
+  "out_file": "heavy-rain-in-the-city_freesound-60aa8e98-8b73-4be4-964e-665a3b2c81fd_.mp3",
+  "audible": 73.78,
+  "raw": 74.03,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "ambience",
   "src": "freesound-6391c8f0-3fdd-4cbd-a4aa-67b0d548eeb9__bps-skateboarding-riding-city-street-pushing-fas.mp3",
   "out_file": "bps-skateboarding-riding-city-street-pushing-fas_freesound-6391c8f0-3fdd-4cbd-a4aa-67b0d548eeb9_.mp3",
   "audible": 80.42,
@@ -8389,6 +8722,15 @@
  },
  {
   "cat": "ambience",
+  "src": "freesound-96c9e107-8e1d-48cf-9682-ce030e2bb7ee__rain-thunder-mp3.mp3",
+  "out_file": "rain-thunder-mp3_freesound-96c9e107-8e1d-48cf-9682-ce030e2bb7ee_.mp3",
+  "audible": 17.34,
+  "raw": 19.01,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "ambience",
   "src": "freesound-96eea9fb-b01a-437f-b9f6-744f263bcccd__esperaza-market-crowd-binaural-france.mp3",
   "out_file": "esperaza-market-crowd-binaural-france_freesound-96eea9fb-b01a-437f-b9f6-744f263bcccd_.mp3",
   "audible": 78.73,
@@ -8510,6 +8852,15 @@
   "out_file": "s13-09-busy-restaurant-walla-very-noisy-crowd-mu_freesound-a2641471-9e80-49d8-be65-ba1a4162c0ca_.mp3",
   "audible": 45.04,
   "raw": 45.39,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "ambience",
+  "src": "freesound-a3fcc6d0-c4aa-4c1d-abfe-47287f48777e__1-minute-rain-medium.mp3",
+  "out_file": "1-minute-rain-medium_freesound-a3fcc6d0-c4aa-4c1d-abfe-47287f48777e_.mp3",
+  "audible": 51.76,
+  "raw": 51.83,
   "out": 10.0,
   "action": "cut10"
  },
@@ -9136,6 +9487,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-0a4d5dd7-5fca-4880-a79f-9dcf5f76d972__small-group-laugh-6-flac.mp3",
+  "out_file": "small-group-laugh-6-flac_freesound-0a4d5dd7-5fca-4880-a79f-9dcf5f76d972_.mp3",
+  "audible": 3.24,
+  "raw": 3.24,
+  "out": 3.24,
+  "action": "keep"
+ },
+ {
+  "cat": "human",
   "src": "freesound-0b3e9906-1967-4fb5-ba83-4deaca02ae57__gasp-4-wav.mp3",
   "out_file": "gasp-4-wav_freesound-0b3e9906-1967-4fb5-ba83-4deaca02ae57_.mp3",
   "audible": 1.03,
@@ -9181,6 +9541,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-1274f7ec-94da-4965-aebd-cb409b058e5e__sneeze-single-b-wav.mp3",
+  "out_file": "sneeze-single-b-wav_freesound-1274f7ec-94da-4965-aebd-cb409b058e5e_.mp3",
+  "audible": 0.7,
+  "raw": 1.39,
+  "out": 0.7,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-1509d410-764f-4615-a3d4-bae4e0d872f8__underwater-breathing.mp3",
   "out_file": "underwater-breathing_freesound-1509d410-764f-4615-a3d4-bae4e0d872f8_.mp3",
   "audible": 6.88,
@@ -9196,6 +9565,15 @@
   "raw": 9.56,
   "out": 9.56,
   "action": "keep"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-173e8b0a-f062-4d4f-bacf-4dd346d24ad0__cough.mp3",
+  "out_file": "cough_freesound-173e8b0a-f062-4d4f-bacf-4dd346d24ad0_.mp3",
+  "audible": 1.16,
+  "raw": 2.41,
+  "out": 1.16,
+  "action": "trim"
  },
  {
   "cat": "human",
@@ -9244,6 +9622,24 @@
  },
  {
   "cat": "human",
+  "src": "freesound-21fc3881-7b72-4642-ae13-2eaa5252bb8e__sigh-1-mp3.mp3",
+  "out_file": "sigh-1-mp3_freesound-21fc3881-7b72-4642-ae13-2eaa5252bb8e_.mp3",
+  "audible": 3.59,
+  "raw": 3.59,
+  "out": 3.59,
+  "action": "keep"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-231a2b59-828b-4e97-bb13-7c33e2ec4d40__male-sick-cough.mp3",
+  "out_file": "male-sick-cough_freesound-231a2b59-828b-4e97-bb13-7c33e2ec4d40_.mp3",
+  "audible": 1.24,
+  "raw": 1.57,
+  "out": 1.24,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-24643419-5d96-425d-aea9-9c560a6f3fa3__female-breathing-heavily.mp3",
   "out_file": "female-breathing-heavily_freesound-24643419-5d96-425d-aea9-9c560a6f3fa3_.mp3",
   "audible": 15.8,
@@ -9271,6 +9667,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-27d65ca1-b946-4fb5-a1af-0197e76a258f__applause-2-wav.mp3",
+  "out_file": "applause-2-wav_freesound-27d65ca1-b946-4fb5-a1af-0197e76a258f_.mp3",
+  "audible": 6.07,
+  "raw": 6.07,
+  "out": 6.07,
+  "action": "keep"
+ },
+ {
+  "cat": "human",
   "src": "freesound-29f8f87d-b39d-4a1c-857c-9d1add46555d__baby-cry-short-002-170829-1221-wav.mp3",
   "out_file": "baby-cry-short-002-170829-1221-wav_freesound-29f8f87d-b39d-4a1c-857c-9d1add46555d_.mp3",
   "audible": 1.14,
@@ -9289,12 +9694,30 @@
  },
  {
   "cat": "human",
+  "src": "freesound-2cdf201d-29d0-427f-bec8-49410c203225__coughing-in-church-01-130525-13-wav.mp3",
+  "out_file": "coughing-in-church-01-130525-13-wav_freesound-2cdf201d-29d0-427f-bec8-49410c203225_.mp3",
+  "audible": 11.3,
+  "raw": 11.36,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "human",
   "src": "freesound-2d5efcc1-d1f9-4220-a887-b5ea11279919__clapping.mp3",
   "out_file": "clapping_freesound-2d5efcc1-d1f9-4220-a887-b5ea11279919_.mp3",
   "audible": 8.18,
   "raw": 8.29,
   "out": 8.18,
   "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-2dd8b2b1-f75a-40e7-befe-cde6c569ced4__laugh-group-of-children-wav.mp3",
+  "out_file": "laugh-group-of-children-wav_freesound-2dd8b2b1-f75a-40e7-befe-cde6c569ced4_.mp3",
+  "audible": 6.72,
+  "raw": 6.72,
+  "out": 6.72,
+  "action": "keep"
  },
  {
   "cat": "human",
@@ -9388,11 +9811,29 @@
  },
  {
   "cat": "human",
+  "src": "freesound-416a0fbf-0efc-4964-99ec-c75918ec36a5__woman-sneeze.mp3",
+  "out_file": "woman-sneeze_freesound-416a0fbf-0efc-4964-99ec-c75918ec36a5_.mp3",
+  "audible": 3.14,
+  "raw": 5.41,
+  "out": 3.14,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-42456a37-8b9b-43f8-bbb9-fd83fc4c002a__woman-sigh.mp3",
   "out_file": "woman-sigh_freesound-42456a37-8b9b-43f8-bbb9-fd83fc4c002a_.mp3",
   "audible": 0.8,
   "raw": 0.89,
   "out": 0.8,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-42491867-9cdb-4121-b73c-2d3f08c89d20__breathing-mouth-aiff.mp3",
+  "out_file": "breathing-mouth-aiff_freesound-42491867-9cdb-4121-b73c-2d3f08c89d20_.mp3",
+  "audible": 9.84,
+  "raw": 11.45,
+  "out": 9.84,
   "action": "trim"
  },
  {
@@ -9403,6 +9844,24 @@
   "raw": 3.36,
   "out": 3.2,
   "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-4330e190-f873-475c-b781-eee7e4494169__applause-1-wav.mp3",
+  "out_file": "applause-1-wav_freesound-4330e190-f873-475c-b781-eee7e4494169_.mp3",
+  "audible": 5.45,
+  "raw": 5.45,
+  "out": 5.45,
+  "action": "keep"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-44b598aa-8805-4e5a-b45c-04921b927d3a__girl-sigh-of-scare-03-wav.mp3",
+  "out_file": "girl-sigh-of-scare-03-wav_freesound-44b598aa-8805-4e5a-b45c-04921b927d3a_.mp3",
+  "audible": 0.32,
+  "raw": 0.32,
+  "out": 0.32,
+  "action": "keep"
  },
  {
   "cat": "human",
@@ -9460,6 +9919,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-4e685a4f-14c0-47b1-b29a-508466259e60__heavy-breathing-air-burst-shock-alarm-panic.mp3",
+  "out_file": "heavy-breathing-air-burst-shock-alarm-panic_freesound-4e685a4f-14c0-47b1-b29a-508466259e60_.mp3",
+  "audible": 9.36,
+  "raw": 9.41,
+  "out": 9.36,
+  "action": "keep"
+ },
+ {
+  "cat": "human",
   "src": "freesound-4eea677a-c2db-46df-a178-3ba7456fc770__applause-5.mp3",
   "out_file": "applause-5_freesound-4eea677a-c2db-46df-a178-3ba7456fc770_.mp3",
   "audible": 15.44,
@@ -9484,6 +9952,15 @@
   "raw": 8.84,
   "out": 8.84,
   "action": "keep"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-560a03c3-d421-4a31-be6a-9ffa52ee8d73__laugh-13-mp3.mp3",
+  "out_file": "laugh-13-mp3_freesound-560a03c3-d421-4a31-be6a-9ffa52ee8d73_.mp3",
+  "audible": 9.64,
+  "raw": 11.05,
+  "out": 9.64,
+  "action": "trim"
  },
  {
   "cat": "human",
@@ -9559,6 +10036,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-6057940f-4177-4767-bece-871e1a0ede71__sneeze-single-d-wav.mp3",
+  "out_file": "sneeze-single-d-wav_freesound-6057940f-4177-4767-bece-871e1a0ede71_.mp3",
+  "audible": 0.8,
+  "raw": 1.33,
+  "out": 0.8,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-607f7103-3487-4765-9d30-1f63f6a1dfe2__a-clap.mp3",
   "out_file": "a-clap_freesound-607f7103-3487-4765-9d30-1f63f6a1dfe2_.mp3",
   "audible": 0.2,
@@ -9568,11 +10054,29 @@
  },
  {
   "cat": "human",
+  "src": "freesound-613a9b20-c344-4fd7-9810-8a280c5392fd__woman-breathing-heavily-horror-stress-sex-2-wav.mp3",
+  "out_file": "woman-breathing-heavily-horror-stress-sex-2-wav_freesound-613a9b20-c344-4fd7-9810-8a280c5392fd_.mp3",
+  "audible": 13.66,
+  "raw": 13.66,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "human",
   "src": "freesound-622c8d4a-6996-41f0-bbbe-917667726a0a__yawn-02.mp3",
   "out_file": "yawn-02_freesound-622c8d4a-6996-41f0-bbbe-917667726a0a_.mp3",
   "audible": 0.96,
   "raw": 1.04,
   "out": 0.96,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-62f02b09-1bad-413a-a450-3e0764af26bb__sneeze-2-wav.mp3",
+  "out_file": "sneeze-2-wav_freesound-62f02b09-1bad-413a-a450-3e0764af26bb_.mp3",
+  "audible": 0.58,
+  "raw": 0.76,
+  "out": 0.58,
   "action": "trim"
  },
  {
@@ -9655,6 +10159,15 @@
   "raw": 6.93,
   "out": 3.9,
   "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-6aebe3c8-68b0-4539-bc3a-6214ffe19d06__applause-1.mp3",
+  "out_file": "applause-1_freesound-6aebe3c8-68b0-4539-bc3a-6214ffe19d06_.mp3",
+  "audible": 14.64,
+  "raw": 16.86,
+  "out": 10.0,
+  "action": "cut10"
  },
  {
   "cat": "human",
@@ -9748,6 +10261,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-79e9f681-53a5-4687-8782-fdc0b2375859__short-female-sigh.mp3",
+  "out_file": "short-female-sigh_freesound-79e9f681-53a5-4687-8782-fdc0b2375859_.mp3",
+  "audible": 1.6,
+  "raw": 3.02,
+  "out": 1.6,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-7b649359-44a1-4c07-a98c-7316c7923b59__evil-laugh-9-wav.mp3",
   "out_file": "evil-laugh-9-wav_freesound-7b649359-44a1-4c07-a98c-7316c7923b59_.mp3",
   "audible": 9.58,
@@ -9802,6 +10324,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-7dc8dc79-a8ce-43cf-b3fb-113f7db51217__woman-female-coughing-sniffing-wav.mp3",
+  "out_file": "woman-female-coughing-sniffing-wav_freesound-7dc8dc79-a8ce-43cf-b3fb-113f7db51217_.mp3",
+  "audible": 16.62,
+  "raw": 18.09,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "human",
   "src": "freesound-8174778b-c78a-4aa0-bf4a-294209b42747__sneeze-03-aiff.mp3",
   "out_file": "sneeze-03-aiff_freesound-8174778b-c78a-4aa0-bf4a-294209b42747_.mp3",
   "audible": 1.82,
@@ -9817,6 +10348,15 @@
   "raw": 2.7,
   "out": 2.1,
   "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-84f6ff72-f07e-4a34-9646-19dade202d00__mask-breathing-sound.mp3",
+  "out_file": "mask-breathing-sound_freesound-84f6ff72-f07e-4a34-9646-19dade202d00_.mp3",
+  "audible": 15.81,
+  "raw": 15.81,
+  "out": 10.0,
+  "action": "cut10"
  },
  {
   "cat": "human",
@@ -9901,6 +10441,24 @@
  },
  {
   "cat": "human",
+  "src": "freesound-8ee8f852-758f-4a86-93c9-18d93b4292c9__sneeze-ac-1-wav.mp3",
+  "out_file": "sneeze-ac-1-wav_freesound-8ee8f852-758f-4a86-93c9-18d93b4292c9_.mp3",
+  "audible": 0.98,
+  "raw": 3.92,
+  "out": 0.98,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-9189e648-5846-488e-a9f3-4439bfa7ba91__long-sigh-1-wav.mp3",
+  "out_file": "long-sigh-1-wav_freesound-9189e648-5846-488e-a9f3-4439bfa7ba91_.mp3",
+  "audible": 1.86,
+  "raw": 3.08,
+  "out": 1.86,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-9692f8b0-d7fa-4ec1-8359-dfdc2f245a54__swallowing-water-wav.mp3",
   "out_file": "swallowing-water-wav_freesound-9692f8b0-d7fa-4ec1-8359-dfdc2f245a54_.mp3",
   "audible": 2.86,
@@ -9937,12 +10495,30 @@
  },
  {
   "cat": "human",
+  "src": "freesound-9a87f6af-173b-4fc0-a455-192a694a106b__female-evil-laugh.mp3",
+  "out_file": "female-evil-laugh_freesound-9a87f6af-173b-4fc0-a455-192a694a106b_.mp3",
+  "audible": 3.04,
+  "raw": 3.1,
+  "out": 3.04,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-9b3effe1-bd9f-4d75-8ac0-3b2d1f27aeb2__man-sneezing-sneeze-2.mp3",
   "out_file": "man-sneezing-sneeze-2_freesound-9b3effe1-bd9f-4d75-8ac0-3b2d1f27aeb2_.mp3",
   "audible": 1.58,
   "raw": 2.87,
   "out": 1.58,
   "action": "trim"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-9cbd830d-b464-4aef-92dd-f8c6f9410a1d__laughing-witch-or-old-woman-in-a-rocking-chair.mp3",
+  "out_file": "laughing-witch-or-old-woman-in-a-rocking-chair_freesound-9cbd830d-b464-4aef-92dd-f8c6f9410a1d_.mp3",
+  "audible": 6.56,
+  "raw": 6.56,
+  "out": 6.56,
+  "action": "keep"
  },
  {
   "cat": "human",
@@ -10042,6 +10618,15 @@
   "raw": 13.92,
   "out": 10.0,
   "action": "cut10"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-adb14fdb-d32c-4be6-836b-86f834085803__cough.mp3",
+  "out_file": "cough_freesound-adb14fdb-d32c-4be6-836b-86f834085803_.mp3",
+  "audible": 8.96,
+  "raw": 9.0,
+  "out": 8.96,
+  "action": "keep"
  },
  {
   "cat": "human",
@@ -10189,6 +10774,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-cd07c085-c4a8-49be-908f-e2fe44c33f07__applause-small-crowd-mp3.mp3",
+  "out_file": "applause-small-crowd-mp3_freesound-cd07c085-c4a8-49be-908f-e2fe44c33f07_.mp3",
+  "audible": 14.82,
+  "raw": 14.9,
+  "out": 10.0,
+  "action": "cut10"
+ },
+ {
+  "cat": "human",
   "src": "freesound-cd5b4c8b-d2aa-4d3a-bf8d-22c37f705d6a__rbh-applause-05-big-wav.mp3",
   "out_file": "rbh-applause-05-big-wav_freesound-cd5b4c8b-d2aa-4d3a-bf8d-22c37f705d6a_.mp3",
   "audible": 17.28,
@@ -10297,6 +10891,15 @@
  },
  {
   "cat": "human",
+  "src": "freesound-e86b9465-cbc1-4c71-b58c-82b36eca60e2__female-sigh-edit.mp3",
+  "out_file": "female-sigh-edit_freesound-e86b9465-cbc1-4c71-b58c-82b36eca60e2_.mp3",
+  "audible": 3.08,
+  "raw": 3.88,
+  "out": 3.08,
+  "action": "trim"
+ },
+ {
+  "cat": "human",
   "src": "freesound-e93a35cb-f415-4656-a3e4-a79552b29e37__man-sneezing-sneeze-3.mp3",
   "out_file": "man-sneezing-sneeze-3_freesound-e93a35cb-f415-4656-a3e4-a79552b29e37_.mp3",
   "audible": 0.48,
@@ -10366,6 +10969,15 @@
   "raw": 1.2,
   "out": 1.2,
   "action": "keep"
+ },
+ {
+  "cat": "human",
+  "src": "freesound-f664b4a5-590b-481a-9fce-29d66e540f8a__applause.mp3",
+  "out_file": "applause_freesound-f664b4a5-590b-481a-9fce-29d66e540f8a_.mp3",
+  "audible": 7.82,
+  "raw": 8.94,
+  "out": 7.82,
+  "action": "trim"
  },
  {
   "cat": "human",
