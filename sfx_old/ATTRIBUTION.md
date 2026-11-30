@@ -3,9 +3,9 @@
 本文件由 `fetch_openverse.py` 自动生成，请勿手改。
 把本目录的音频随产品分发时，**必须**保留本文件（CC0 除外，但建议保留）。
 
-共 391 条音效。
+共 593 条音效。
 
-## CC0 1.0（公共领域贡献，可自由商用与再分发）（258 条）
+## CC0 1.0（公共领域贡献，可自由商用与再分发）（381 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
@@ -267,8 +267,131 @@
 | `sfx/traffic/freesound-eab7cb51-3aca-4b53-8c6c-79a43aa674bf__car-horn-beeps-mp3.mp3` | Car Horn Beeps.mp3 | hsaunier10 | [freesound](https://freesound.org/people/hsaunier10/sounds/254678) |
 | `sfx/traffic/freesound-f60deb8a-0e36-4ac6-ac87-8855df52194a__airplane-flyover-mp3.mp3` | AIRPLANE FLYOVER.mp3 | tubbers | [freesound](https://freesound.org/people/tubbers/sounds/211870) |
 | `sfx/traffic/freesound-fb57293c-b519-4a86-83a5-ad9a9bfd05f9__traffic-2-bus-passing.mp3` | Traffic 2, bus passing | giddster | [freesound](https://freesound.org/people/giddster/sounds/336648) |
+| `sfx_old/animals/freesound-011c6df4-a504-4a71-b7a2-1de72c356684__generic-creature-growl-alligator-like-wav.mp3` | Generic creature growl (alligator like).wav | Tmd17 | [freesound](https://freesound.org/people/Tmd17/sounds/411750) |
+| `sfx_old/animals/freesound-025e1181-c9ef-4f14-8db8-5b070bc55773__turkeys-gobbling-in-barn-mp3.mp3` | Turkeys gobbling in barn.mp3 | DrDufus | [freesound](https://freesound.org/people/DrDufus/sounds/417327) |
+| `sfx_old/animals/freesound-046bff38-025a-4155-ab61-d088559ca129__squeakfinal-wav.mp3` | squeakFinal.wav | Higgs01 | [freesound](https://freesound.org/people/Higgs01/sounds/428114) |
+| `sfx_old/animals/freesound-07202922-7f6b-494a-9b7d-740540d0e23b__parrot-talking-wav.mp3` | parrot_talking.wav | mannhawks | [freesound](https://freesound.org/people/mannhawks/sounds/241300) |
+| `sfx_old/animals/freesound-07ad1d61-6113-4827-8b85-5403c30ef52f__180526-bee-buzzing-away-isolated-event-toronto-f.mp3` | 180526 Bee buzzing away, isolated event, TORONTO.flac | TRP | [freesound](https://freesound.org/people/TRP/sounds/570986) |
+| `sfx_old/animals/freesound-085c4742-3aa5-4d4c-8f36-b0cc7300171d__flying-car-taking-off.mp3` | flying car taking off | urrbano | [freesound](https://freesound.org/people/urrbano/sounds/594266) |
+| `sfx_old/animals/freesound-0cb8a778-e089-42c6-903c-28c9b1deef3f__deep-monster-growl.mp3` | Deep Monster Growl | uagadugu | [freesound](https://freesound.org/people/uagadugu/sounds/222523) |
+| `sfx_old/animals/freesound-0d760b68-db89-4656-bb6a-d89ffe3e5cf6__red-arrows-hawk-overhead.mp3` | Red Arrows Hawk overhead | surrey_film | [freesound](https://freesound.org/people/surrey_film/sounds/162246) |
+| `sfx_old/animals/freesound-0e6c54a4-7293-483f-bd15-1009842389c5__t-rex-roar-kingoftheforest-wav.mp3` | T-rex roar -KingofTheForest.wav | Nerdwizard78 | [freesound](https://freesound.org/people/Nerdwizard78/sounds/643747) |
+| `sfx_old/animals/freesound-1029c627-6f71-44bd-9e9e-95d03d49e71d__bison-bellowing-yellowstone-national-park.mp3` | Bison bellowing - Yellowstone National Park | Nivatius | [freesound](https://freesound.org/people/Nivatius/sounds/519594) |
+| `sfx_old/animals/freesound-129c268f-f465-425c-918a-80b7030f4b8c__door-open-close-heavy-wooden-hard-loud-creak-sea.mp3` | Door Open Close Heavy Wooden Hard Loud Creak Seal Theatre | LampEight | [freesound](https://freesound.org/people/LampEight/sounds/402465) |
+| `sfx_old/animals/freesound-12e330f5-d305-4dc1-81ca-2b554b5e3b03__loch-ness-monster-roar-wav.mp3` | Loch Ness Monster Roar.Wav | Scpsea | [freesound](https://freesound.org/people/Scpsea/sounds/721695) |
+| `sfx_old/animals/freesound-1879ab8f-560f-4e52-bb64-560e92219ea4__2020-04-11-starship-rat-slo-dream-c.mp3` | 2020-04-11 Starship Rat Slo Dream - C | Doctor_Dreamchip | [freesound](https://freesound.org/people/Doctor_Dreamchip/sounds/513477) |
+| `sfx_old/animals/freesound-1a1bc6ee-af2a-4f58-a30b-46a6d55bb2bb__deer-meewing-01-wav.mp3` | Deer Meewing 01.wav | msantoro11 | [freesound](https://freesound.org/people/msantoro11/sounds/351113) |
+| `sfx_old/animals/freesound-1a4f8bcf-9db7-4b26-ba4e-fa692c30f402__big-bear-lake-morning-ambience-and-llama-chewing.mp3` | big bear lake - morning ambience and llama chewing 2.wav | clawback | [freesound](https://freesound.org/people/clawback/sounds/426966) |
+| `sfx_old/animals/freesound-1b2bbcb4-2435-4cf3-9433-7eeecc526b29__horse.mp3` | Horse | poodaddy69 | [freesound](https://freesound.org/people/poodaddy69/sounds/521246) |
+| `sfx_old/animals/freesound-1b5fa3cd-18ef-4b13-8061-5ac842763855__red-fox-screeching-mp3.mp3` | red fox screeching.mp3 | craig.cerinocraigsays | [freesound](https://freesound.org/people/craig.cerinocraigsays/sounds/537587) |
+| `sfx_old/animals/freesound-1dad14b2-0e0a-4961-bd38-862637fe37ff__hornhead-calls.mp3` | Hornhead Calls | Scpsea | [freesound](https://freesound.org/people/Scpsea/sounds/724148) |
+| `sfx_old/animals/freesound-218275ab-f710-4f30-9847-f3ebd873d986__bellowing-deer-animal-nature-hirsch-r-hren-tiere.mp3` | Bellowing deer - Animal - Nature - Hirsch - Röhren - Tiere - Wald | IchBinChrist | [freesound](https://freesound.org/people/IchBinChrist/sounds/407631) |
+| `sfx_old/animals/freesound-236cbd6a-667f-4378-860b-a6859fec7687__g12-05-camel-grunt-wav.mp3` | G12-05-Camel Grunt.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/437937) |
+| `sfx_old/animals/freesound-24a809d3-a92c-4420-a0c7-5adf9ad21b65__bat-like-monster-sonar-click-wav.mp3` | bat-like monster sonar click.wav | vestibule-door | [freesound](https://freesound.org/people/vestibule-door/sounds/669717) |
+| `sfx_old/animals/freesound-268e2e6c-9b22-487b-a1bf-8204989dc0da__nemean-roar-wav.mp3` | Nemean Roar.wav | rifthead | [freesound](https://freesound.org/people/rifthead/sounds/240311) |
+| `sfx_old/animals/freesound-276f0e36-15ae-4e41-b07b-591d7391b91b__40-madre-llama-a-claire-mom-calling-claire-wav.mp3` | 40. Madre llama a claire Mom calling Claire.wav | cabusta9 | [freesound](https://freesound.org/people/cabusta9/sounds/443771) |
+| `sfx_old/animals/freesound-27831745-a017-41fc-8c62-9232db2b62c2__hyenalaugh1-wav.mp3` | HyenaLaugh1.wav | sounagix | [freesound](https://freesound.org/people/sounagix/sounds/680844) |
+| `sfx_old/animals/freesound-281e7949-5279-48d1-92e7-746e3042edbe__92bpm-qld-skqql-scratchin-like-the-koala-003-ogg.mp3` | 92bpm_QLD-SKQQL_Scratchin Like The Koala - 003.ogg | hello_flowers | [freesound](https://freesound.org/people/hello_flowers/sounds/39586) |
+| `sfx_old/animals/freesound-29caaa2f-e810-4199-9737-9951a6b34ec9__frogs-croaking.mp3` | Frogs Croaking | Tiagorlp | [freesound](https://freesound.org/people/Tiagorlp/sounds/698930) |
+| `sfx_old/animals/freesound-2f55e959-c72e-4ab8-8b24-2c5f323d998b__07-confirmation-wav.mp3` | 07-confirmation.wav | drzhnn | [freesound](https://freesound.org/people/drzhnn/sounds/199940) |
+| `sfx_old/animals/freesound-2fa4c328-8be4-456a-86f0-0017f04e61d1__monster-growl-01.mp3` | Monster Growl 01 | Ezcah | [freesound](https://freesound.org/people/Ezcah/sounds/188026) |
+| `sfx_old/animals/freesound-302a8b6d-e30a-4430-b192-c32a3b6f7d0d__dolphin-robotic-mp3.mp3` | dolphin robotic.mp3 | milton. | [freesound](https://freesound.org/people/milton./sounds/244455) |
+| `sfx_old/animals/freesound-38aabeca-253e-41d2-8405-56e85a64fd09__zombie-gargles.mp3` | Zombie gargles | Breviceps | [freesound](https://freesound.org/people/Breviceps/sounds/445983) |
+| `sfx_old/animals/freesound-3a946190-883e-42b3-b818-ecd3bf90a7e5__dolphin-noise-wav.mp3` | Dolphin Noise-.wav | jfournier18 | [freesound](https://freesound.org/people/jfournier18/sounds/456151) |
+| `sfx_old/animals/freesound-3cdf4254-f818-4341-88bb-e7819185cd18__mice-sqeak-wav.mp3` | Mice Sqeak.wav | adamamazing | [freesound](https://freesound.org/people/adamamazing/sounds/557703) |
+| `sfx_old/animals/freesound-3f6303e0-aec3-4cf1-94ee-fb778297b711__single-bird-chirp-2.mp3` | Single Bird Chirp 2 | alegemaate | [freesound](https://freesound.org/people/alegemaate/sounds/233254) |
+| `sfx_old/animals/freesound-4362b0eb-11e6-4ad5-9f7c-f6f23474af63__turkey-gobble-96khz-wav.mp3` | Turkey - Gobble - 96kHz.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/233123) |
+| `sfx_old/animals/freesound-437c6fea-56cb-47f2-9bd0-bd92455e44c7__dragon-roar.mp3` | Dragon Roar | tambascot | [freesound](https://freesound.org/people/tambascot/sounds/203105) |
+| `sfx_old/animals/freesound-44fee77d-4624-4f16-9497-4d9e51dcb4d2__angry-beast-wav.mp3` | Angry Beast.wav | husky70 | [freesound](https://freesound.org/people/husky70/sounds/170454) |
+| `sfx_old/animals/freesound-48512fc4-aa29-4e01-8a77-ecd08e882f13__bouncing-kangaroo-boing.mp3` | Bouncing Kangaroo Boing | smokinghotdog | [freesound](https://freesound.org/people/smokinghotdog/sounds/584236) |
+| `sfx_old/animals/freesound-485f7c0f-a60e-4b92-b6e5-08b8819b3393__bouncy-ball-bouncing-on-alligator-rock-in-the-pa.mp3` | Bouncy Ball Bouncing on Alligator Rock in the Patapsco River | NathanaelBray | [freesound](https://freesound.org/people/NathanaelBray/sounds/650974) |
+| `sfx_old/animals/freesound-487436af-3580-4bb4-8844-4c97a623a01d__duck-quacking-loudly-three-times.mp3` | Duck Quacking Loudly Three Times | Owen_Garcia | [freesound](https://freesound.org/people/Owen_Garcia/sounds/719114) |
+| `sfx_old/animals/freesound-4bba9451-f53f-4e84-a8a5-d31fb7de47a2__r01-57-chickens-clucking-and-shrieking-wav.mp3` | R01-57-Chickens Clucking and Shrieking.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/479592) |
+| `sfx_old/animals/freesound-4f34fd98-5db1-4f02-8ef4-188e038bd7fb__bird-peacock-call.mp3` | Bird, Peacock Call | Kinoton | [freesound](https://freesound.org/people/Kinoton/sounds/688203) |
+| `sfx_old/animals/freesound-511557f4-b4fe-4ccb-859f-bdbe4a8fb21f__owl-hooting-mp3.mp3` | Owl Hooting.mp3 | howebzar | [freesound](https://freesound.org/people/howebzar/sounds/415153) |
+| `sfx_old/animals/freesound-51a552f0-9a11-4374-8f3c-25de47f828b4__donkey-braying-close-to-the-market-in-morocco.mp3` | Donkey braying close to the market, in Morocco. | felix.blume | [freesound](https://freesound.org/people/felix.blume/sounds/152907) |
+| `sfx_old/animals/freesound-51bbfcd7-6666-42ad-8d8c-6dfca0c44e96__tortoise-vs-hare-160bpm.mp3` | Tortoise vs. Hare_160bpm | NenadSimic | [freesound](https://freesound.org/people/NenadSimic/sounds/268110) |
+| `sfx_old/animals/freesound-543ee64c-381f-4507-9443-c92989028ee9__cicadas-wav.mp3` | Cicadas.wav | Alienguy500 | [freesound](https://freesound.org/people/Alienguy500/sounds/654024) |
+| `sfx_old/animals/freesound-55a0fe65-feb2-46a0-bdca-3e97a2e1c5ca__pig-grunt-3-96khz-wav.mp3` | Pig - Grunt 3 - 96kHz.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/233171) |
+| `sfx_old/animals/freesound-56634251-e07a-495a-b698-558a9a562ba8__hooves-hard-muddy-surface-layer-03.mp3` | Hooves, Hard Muddy Surface / Layer 03 | kalhan | [freesound](https://freesound.org/people/kalhan/sounds/434804) |
+| `sfx_old/animals/freesound-5a7123d0-2978-416d-af79-53416da5105b__tiger-roar.mp3` | Tiger Roar | lauramellis | [freesound](https://freesound.org/people/lauramellis/sounds/263115) |
+| `sfx_old/animals/freesound-5bd546f5-ef02-4947-91e2-4a217c590eb2__beaver-lakes-birds.mp3` | Beaver Lakes Birds | olafitiany | [freesound](https://freesound.org/people/olafitiany/sounds/796155) |
+| `sfx_old/animals/freesound-5ff34b22-96b5-4aa9-bab1-40c701fc3ca6__chicken-single-alarm-call.mp3` | Chicken Single Alarm Call | Rudmer_Rotteveel | [freesound](https://freesound.org/people/Rudmer_Rotteveel/sounds/316920) |
+| `sfx_old/animals/freesound-61b8bfd2-218d-4fca-9fe7-454b0df3a39e__door-close-heavy-metal-glass-slow-creak-seal-the.mp3` | Door Close Heavy Metal Glass Slow Creak Seal Theatre | LampEight | [freesound](https://freesound.org/people/LampEight/sounds/402459) |
+| `sfx_old/animals/freesound-64ad82f6-f8f7-4315-bc73-711d77cbc646__car-rain-wav.mp3` | Car Rain.wav | Smukey9 | [freesound](https://freesound.org/people/Smukey9/sounds/387064) |
+| `sfx_old/animals/freesound-6c882696-5624-4ca1-947b-35ead19f813e__zombie-cuisine.mp3` | Zombie Cuisine | blaukreuz | [freesound](https://freesound.org/people/blaukreuz/sounds/165131) |
+| `sfx_old/animals/freesound-6e771e40-d8a5-4303-a31c-34c6c8f6cf8f__gateway-shaker-aif.mp3` | Gateway Shaker.aif | Unknown_Audio | [freesound](https://freesound.org/people/Unknown_Audio/sounds/416907) |
+| `sfx_old/animals/freesound-6e92e8ff-aeeb-4c19-b9f5-68a5ae1a0468__seagull-2-fx-wav.mp3` | seagull 2 fx.wav | Snapper4298 | [freesound](https://freesound.org/people/Snapper4298/sounds/166710) |
+| `sfx_old/animals/freesound-709ca44c-014b-47c3-ad0f-4a09479f63fa__quick-sea-lion-bark.mp3` | Quick sea lion bark | RavenWolfProds | [freesound](https://freesound.org/people/RavenWolfProds/sounds/503658) |
+| `sfx_old/animals/freesound-71871b74-4a6f-46ed-b29c-d9f3e5d6b543__single-goat-bleating-2x.mp3` | Single Goat Bleating 2x | Kinoton | [freesound](https://freesound.org/people/Kinoton/sounds/581240) |
+| `sfx_old/animals/freesound-753024fa-acf0-468d-a927-aa655dbd3fb3__badger-eating-peanuts.mp3` | badger eating peanuts | TEDAgame | [freesound](https://freesound.org/people/TEDAgame/sounds/527390) |
+| `sfx_old/animals/freesound-7762c7e1-80d7-4b88-bb5d-1ae7333e7b66__monster-growl-mp3.mp3` | Monster growl.mp3 | cylon8472 | [freesound](https://freesound.org/people/cylon8472/sounds/366671) |
+| `sfx_old/animals/freesound-77ac4efc-f5b7-4de2-9622-a18a9da32bb1__howl-echo-wav.mp3` | Howl_Echo.wav | taure | [freesound](https://freesound.org/people/taure/sounds/380156) |
+| `sfx_old/animals/freesound-7831f20b-fbe3-4b5e-8f76-9d85ba0a11db__fox-sex.mp3` | fox sex | lordomega | [freesound](https://freesound.org/people/lordomega/sounds/514959) |
+| `sfx_old/animals/freesound-7875a74c-d97a-45aa-a3ee-53c174f2fe62__elephant-trumpets-growls-flac.mp3` | Elephant Trumpets Growls.flac | D.jones | [freesound](https://freesound.org/people/D.jones/sounds/527845) |
+| `sfx_old/animals/freesound-78c65a8d-4714-4c34-b9f0-671c8908985b__06-blip-wav.mp3` | 06-blip.wav | drzhnn | [freesound](https://freesound.org/people/drzhnn/sounds/199941) |
+| `sfx_old/animals/freesound-7e4ab390-420d-4636-8890-ebc4df6adb00__s30-27-camels-grunt-and-call-birds-in-bg-wav.mp3` | S30-27 Camels grunt and call; birds in bg.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/675449) |
+| `sfx_old/animals/freesound-7f66d52c-4a83-48fe-8e2d-83445d29903f__cow-moo-6.mp3` | Cow moo #6 | spurioustransients | [freesound](https://freesound.org/people/spurioustransients/sounds/513562) |
+| `sfx_old/animals/freesound-81c61d8c-1faf-4058-b9f5-e9373f572693__92bpm-qld-skqql-scratchin-like-the-koala-002-tri.mp3` | 92bpm_QLD-SKQQL_Scratchin Like The Koala - 002 Triptime.ogg | hello_flowers | [freesound](https://freesound.org/people/hello_flowers/sounds/39585) |
+| `sfx_old/animals/freesound-820888b9-70f6-42f5-9766-5480e21f959e__kr-dying-dolphins.mp3` | KR Dying Dolphins | theatertech455 | [freesound](https://freesound.org/people/theatertech455/sounds/343166) |
+| `sfx_old/animals/freesound-83772cec-0c0a-420c-9be8-91021dd4f3cc__wolfs-wav.mp3` | wolfs.wav | ondrosik | [freesound](https://freesound.org/people/ondrosik/sounds/143568) |
+| `sfx_old/animals/freesound-84509a25-1f2a-4a7c-894f-cb93362c903a__hooves-hard-muddy-surface-layer-10.mp3` | Hooves, Hard Muddy Surface / Layer 10 | kalhan | [freesound](https://freesound.org/people/kalhan/sounds/434811) |
+| `sfx_old/animals/freesound-86c72e3c-baa3-4e69-8fc3-4b2b7bb0cabf__cat-meowing.mp3` | cat meowing | nekoninja | [freesound](https://freesound.org/people/nekoninja/sounds/414042) |
+| `sfx_old/animals/freesound-893f4c61-5745-4dce-89ea-7320c8c1487e__rooster-crowing.mp3` | Rooster Crowing | LoafDV | [freesound](https://freesound.org/people/LoafDV/sounds/385820) |
+| `sfx_old/animals/freesound-89b5da38-d57b-46ba-a620-1ce60f375847__snake-hissing-mp3.mp3` | Snake hissing.mp3 | schreibsel | [freesound](https://freesound.org/people/schreibsel/sounds/540162) |
+| `sfx_old/animals/freesound-8a8f7e29-c123-4d61-a127-90fae91be92b__sheep-bleating.mp3` | Sheep Bleating | Sheyvan | [freesound](https://freesound.org/people/Sheyvan/sounds/471162) |
+| `sfx_old/animals/freesound-8c07d71b-202e-47c4-b385-aef90c5d649d__fox-barking.mp3` | Fox Barking | gadzooks | [freesound](https://freesound.org/people/gadzooks/sounds/397655) |
+| `sfx_old/animals/freesound-903ce2b8-dde4-473c-bcda-eb258a09cd03__pig-grunt-2-96khz-wav.mp3` | Pig - Grunt 2 - 96kHz.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/233170) |
+| `sfx_old/animals/freesound-90445118-54b3-4c39-a808-25e610a3b6b0__92bpm-qld-skqql-scratchin-like-the-koala-004-yea.mp3` | 92bpm_QLD-SKQQL_Scratchin Like The Koala - 004 yeah right.ogg | hello_flowers | [freesound](https://freesound.org/people/hello_flowers/sounds/39587) |
+| `sfx_old/animals/freesound-92e12a79-6428-4f15-8bb9-32ba3f706e39__raven-croak-or-crow-caw.mp3` | Raven Croak or Crow Caw | fudgealtoid | [freesound](https://freesound.org/people/fudgealtoid/sounds/716962) |
+| `sfx_old/animals/freesound-94c6d54a-de0f-4316-880f-29e915c3cf93__sfx-bird-chirp-click-thing-hi-bip-thing-thinger.mp3` | [SFX] bird chirp / click thing / hi - bip / thing thinger | waveplaySFX | [freesound](https://freesound.org/people/waveplaySFX/sounds/218043) |
+| `sfx_old/animals/freesound-979419a1-3fa2-4e8d-b1d3-f64cecc20b6e__230701-bumble-bee-buzzing-collecting-pollen-m10.mp3` | 230701 Bumble Bee, buzzing collecting pollen, M10 ParaEM272s, Toronto 8am | TRP | [freesound](https://freesound.org/people/TRP/sounds/717861) |
+| `sfx_old/animals/freesound-99c8c4ff-246c-4add-89f6-06589425f9fc__mouse-squeak-m4a.mp3` | Mouse squeak.m4a | Alexepoch_YT | [freesound](https://freesound.org/people/Alexepoch_YT/sounds/435708) |
+| `sfx_old/animals/freesound-9d96de9d-30aa-4a92-b9d4-15e7c6ae3760__hawk-cry-bird-ext-wav.mp3` | Hawk,Cry,Bird,Ext.wav | Framing_Noise | [freesound](https://freesound.org/people/Framing_Noise/sounds/319619) |
+| `sfx_old/animals/freesound-a3acfe81-7073-42cb-a23a-ee34862d0b3e__r30-32-ducks-quack-on-pond-wav.mp3` | R30-32-Ducks Quack on Pond.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/479608) |
+| `sfx_old/animals/freesound-a698ec69-3b76-4606-98d4-ea818df08aa0__demon-cow.mp3` | Demon Cow | Scpsea | [freesound](https://freesound.org/people/Scpsea/sounds/710029) |
+| `sfx_old/animals/freesound-a8212920-9ccb-42d5-9df3-1e550afe958c__alien-pterodactyl-sound-effect.mp3` | Alien Pterodactyl Sound Effect | Mastersoundboy2005 | [freesound](https://freesound.org/people/Mastersoundboy2005/sounds/757293) |
+| `sfx_old/animals/freesound-a899c175-3ea4-4665-a6e2-1dfef194a487__lowwhalesong-wav.mp3` | LowWhalesong.wav | RebekahDay | [freesound](https://freesound.org/people/RebekahDay/sounds/171945) |
+| `sfx_old/animals/freesound-a9efc204-a353-4ef3-9cc0-c5c9a12250e9__children-s-toy-animal-sounds.mp3` | Children's Toy Animal Sounds | f-r-a-g-i-l-e | [freesound](https://freesound.org/people/f-r-a-g-i-l-e/sounds/483152) |
+| `sfx_old/animals/freesound-aa8ab597-f0d9-4b37-b46e-33ad72b20723__s01-19-lion-growls-elephant-trumpets-in-distance.mp3` | S01-19_Lion growls & elephant trumpets in distance.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/675436) |
+| `sfx_old/animals/freesound-ad1c8d76-a1a0-4611-a583-285c170d0d06__steady-the-calico-f-feline-fast-furrie-famous-fr.mp3` | Steady The Calico (F#) (Feline, Fast, Furrie, Famous, Friendly, Finder).WAV | BalancedEnergy10 | [freesound](https://freesound.org/people/BalancedEnergy10/sounds/265541) |
+| `sfx_old/animals/freesound-ad8ccc52-8c09-44cd-b9fb-bc344059d025__sea-lion-2-wav.mp3` | Sea Lion 2.wav | nifvimp | [freesound](https://freesound.org/people/nifvimp/sounds/680734) |
+| `sfx_old/animals/freesound-ae17397e-5190-4b59-bb08-9a17fefc0b9e__angry-snake-hissing-owi-wav.mp3` | Angry snake hissing. OWI.wav | JesterWhoo | [freesound](https://freesound.org/people/JesterWhoo/sounds/706977) |
+| `sfx_old/animals/freesound-bb21ddee-50e6-4851-9592-73d2c17ef510__airplane-warning.mp3` | Airplane warning | OutofPhaze | [freesound](https://freesound.org/people/OutofPhaze/sounds/412197) |
+| `sfx_old/animals/freesound-bbc9885d-b724-454f-adbf-61565721bec6__flamingos.mp3` | Flamingos | Breviceps | [freesound](https://freesound.org/people/Breviceps/sounds/535778) |
+| `sfx_old/animals/freesound-be6fa692-7c5a-4075-ab72-f8be446d1363__jungle-1-wav.mp3` | Jungle 1.wav | paulprit | [freesound](https://freesound.org/people/paulprit/sounds/507445) |
+| `sfx_old/animals/freesound-bffce324-5f0a-4536-b51f-b202e52de6c2__horse-with-old-cart-wav.mp3` | horse with old cart.wav | bruno.auzet | [freesound](https://freesound.org/people/bruno.auzet/sounds/538438) |
+| `sfx_old/animals/freesound-c1cbca79-7388-4d1f-a06d-f49b5bccb9bd__cow-moo-1.mp3` | Cow moo #1 | spurioustransients | [freesound](https://freesound.org/people/spurioustransients/sounds/513559) |
+| `sfx_old/animals/freesound-c3196b06-e3ba-4341-bf57-ccada3530c86__oberheim-xpander-bison-c6-bison-84-127-y7bw-aif.mp3` | Oberheim Xpander - Bison - C6 (Bison-84-127-Y7BW.aif) | modularsamples | [freesound](https://freesound.org/people/modularsamples/sounds/300166) |
+| `sfx_old/animals/freesound-c5e82138-c0e5-4d8a-88c2-4612ce85d195__crow-cawing.mp3` | Crow Cawing | tripjazz | [freesound](https://freesound.org/people/tripjazz/sounds/509103) |
+| `sfx_old/animals/freesound-c677b8e7-d65f-4b8c-9913-99f70f1c8ca9__bee-buzz-2.mp3` | Bee Buzz 2 | AKkingStudio | [freesound](https://freesound.org/people/AKkingStudio/sounds/582684) |
+| `sfx_old/animals/freesound-c7383c59-decf-44fa-a962-6edaf45302e6__mgm-lion-roar-mp3.mp3` | mgm (lion roar).mp3 | mrrap4food | [freesound](https://freesound.org/people/mrrap4food/sounds/618980) |
+| `sfx_old/animals/freesound-ca28d595-c064-4e65-bf62-ba080429e6af__dragon-roar-1-wav.mp3` | Dragon roar 1.wav | AMWD_Mortsel-Edegem-Kontich | [freesound](https://freesound.org/people/AMWD_Mortsel-Edegem-Kontich/sounds/651817) |
+| `sfx_old/animals/freesound-cb745265-33a9-4dfc-8e08-f73d46a9c73f__210701-american-crows-caws-calling-sparrows-robi.mp3` | 210701 American Crows, caws calling, sparrows, robin, urban residential, TORONTO, 7am.wav | TRP | [freesound](https://freesound.org/people/TRP/sounds/616975) |
+| `sfx_old/animals/freesound-cdb7c546-3a9a-4c54-9af8-b569e0d46d44__seagull-2-wav.mp3` | seagull 2.wav | Snapper4298 | [freesound](https://freesound.org/people/Snapper4298/sounds/166707) |
+| `sfx_old/animals/freesound-cec9d968-99a8-4f3d-9922-4ba74d2803c2__donkey-bray.mp3` | Donkey Bray | StarNinjas37 | [freesound](https://freesound.org/people/StarNinjas37/sounds/560692) |
+| `sfx_old/animals/freesound-d1b71179-6f88-42b0-8f05-f5efdc556fcf__jungle-2-wav.mp3` | Jungle 2.wav | paulprit | [freesound](https://freesound.org/people/paulprit/sounds/507444) |
+| `sfx_old/animals/freesound-d1f3fc1f-f7db-4117-8d6b-921c1f393520__cat-meow.mp3` | Cat meow | philsapphire | [freesound](https://freesound.org/people/philsapphire/sounds/256452) |
+| `sfx_old/animals/freesound-d33dc4a1-9e51-4fc5-aa18-72b77affa4e6__birds-chirping-at-night.mp3` | Birds Chirping at Night | ChristianArns | [freesound](https://freesound.org/people/ChristianArns/sounds/387092) |
+| `sfx_old/animals/freesound-d3fa7bd5-562b-44a6-a92a-9ba921386fe3__sea-lion-1-wav.mp3` | Sea Lion 1.wav | nifvimp | [freesound](https://freesound.org/people/nifvimp/sounds/680733) |
+| `sfx_old/animals/freesound-dbc04a8c-c6da-4d33-84d4-0044b35d22a9__s29-22-peacock-calls-wav.mp3` | S29-22 Peacock calls.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/675965) |
+| `sfx_old/animals/freesound-dc618b97-ad84-4030-91ef-c83de5a145bb__seagull-single-call.mp3` | Seagull single call | steaq | [freesound](https://freesound.org/people/steaq/sounds/263786) |
+| `sfx_old/animals/freesound-e092323c-b640-4827-bc21-01b2510308bb__creepy-sound-free-to-use.mp3` | Creepy Sound Free to use | ghjgjhgfrt | [freesound](https://freesound.org/people/ghjgjhgfrt/sounds/528123) |
+| `sfx_old/animals/freesound-e52f40af-a580-44cb-b978-1a56dd7e2b3a__classic-car-jaguar-e-type-driver-door-open-and-c.mp3` | Classic Car Jaguar E Type Driver Door Open And Close.wav | mincedbeats | [freesound](https://freesound.org/people/mincedbeats/sounds/630558) |
+| `sfx_old/animals/freesound-e75cac54-30dd-4038-8fc1-faa15f100e4f__miniature-pterodactyl-sound.mp3` | Miniature Pterodactyl sound | Mastersoundboy2005 | [freesound](https://freesound.org/people/Mastersoundboy2005/sounds/733527) |
+| `sfx_old/animals/freesound-e7d09327-3664-438a-aa32-f8709dfe0502__alligator-deer-sound-alligatorus-ceverius-delvoc.mp3` | Alligator Deer Sound (Alligatorus Ceverius Delvocianises).ogg | Mastersoundboy2005 | [freesound](https://freesound.org/people/Mastersoundboy2005/sounds/634615) |
+| `sfx_old/animals/freesound-e8628696-37d8-487b-bb25-f198892a19cd__monkey-imitation-1.mp3` | Monkey Imitation 1 | AntumDeluge | [freesound](https://freesound.org/people/AntumDeluge/sounds/417817) |
+| `sfx_old/animals/freesound-f0642b3b-c725-42dd-a069-a719fc35f36a__cow-moo-three-times.mp3` | Cow Moo three times | manofham | [freesound](https://freesound.org/people/manofham/sounds/698969) |
+| `sfx_old/animals/freesound-f0b8632c-b327-4634-a477-a79ea4ae87c1__s38-01-man-eaten-by-alligator-screams-wilhelm-sc.mp3` | S38-01 Man eaten by alligator; screams [Wilhelm screams].wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/675810) |
+| `sfx_old/animals/freesound-f44dbe93-04d9-40c5-9672-c530f8c1b78b__pig-grunt-1-96khz-wav.mp3` | Pig - Grunt 1 - 96kHz.wav | JarredGibb | [freesound](https://freesound.org/people/JarredGibb/sounds/233169) |
+| `sfx_old/animals/freesound-f595c6a9-e4b6-4259-9f90-fa33c2cd9f09__affen-schreit-mp3.mp3` | Affen schreit.mp3 | Bidone | [freesound](https://freesound.org/people/Bidone/sounds/67361) |
+| `sfx_old/animals/freesound-f5e4a537-30c4-4aba-830b-1e080f7efbf8__dragon-roar.mp3` | Dragon Roar | frasbr | [freesound](https://freesound.org/people/frasbr/sounds/145729) |
+| `sfx_old/animals/freesound-fa3e394e-4787-4afc-9297-aee085f98aa6__door-open-close-heavy-wooden-medium-creak-seal-t.mp3` | Door Open Close Heavy Wooden Medium Creak Seal Theatre | LampEight | [freesound](https://freesound.org/people/LampEight/sounds/402464) |
+| `sfx_old/animals/freesound-fb0cc273-54ad-4580-af6f-9021b0b96076__raccoon-beat.mp3` | Raccoon Beat | dearydanmusic | [freesound](https://freesound.org/people/dearydanmusic/sounds/653467) |
+| `sfx_old/animals/freesound-fd73426e-cf37-4385-9c12-3d6f6d089508__s27-29a-chimpanzee-noisy-before-demo-wav.mp3` | S27-29a Chimpanzee-Noisy Before Demo.wav | craigsmith | [freesound](https://freesound.org/people/craigsmith/sounds/678059) |
+| `sfx_old/animals/freesound-fdb5dfdf-6b95-49c5-8d5d-7a614995459c__duck-quacking-twice.mp3` | Duck Quacking Twice | Owen_Garcia | [freesound](https://freesound.org/people/Owen_Garcia/sounds/719109) |
 
-## CC BY（需署名）（133 条）
+## CC BY（需署名）（212 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
@@ -405,3 +528,82 @@
 | `sfx/traffic/freesound-df39815f-2daa-41fe-ae84-5ce094a137f6__train-passing-close-left-to-right-a-wav.mp3` | Train Passing, Close, Left to Right, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/346371) |
 | `sfx/traffic/freesound-e8b5b980-02da-49ef-a1f1-14e9552ad95d__bus-truck-horn-blast-wav.mp3` | Bus Truck Horn Blast (wav) | DominikBraun | [freesound](https://freesound.org/people/DominikBraun/sounds/504565) |
 | `sfx/traffic/freesound-f8722b60-f92f-484f-9694-77608eec5db4__french-police-siren-ste-025-wav.mp3` | French police siren STE-025.wav | clapclapcinoeil | [freesound](https://freesound.org/people/clapclapcinoeil/sounds/388972) |
+| `sfx_old/animals/freesound-002e17d5-0019-484c-95ae-7806ee5d6ff5__panicking-bat-squeaks-chirps-buzzes.mp3` | Panicking Bat Squeaks, Chirps, Buzzes | SiriusBizdness | [freesound](https://freesound.org/people/SiriusBizdness/sounds/704181) |
+| `sfx_old/animals/freesound-01c32845-432e-4156-a7f1-caa23e265af0__dinosaur-far-off-dinosaur-step-mp3.mp3` | Dinosaur_Far off dinosaur step.mp3 | CGEffex | [freesound](https://freesound.org/people/CGEffex/sounds/89548) |
+| `sfx_old/animals/freesound-033c1f03-b4ec-49a1-93a9-de2b3fa95ef5__zombie-or-monster-or-lion-roar.mp3` | Zombie (Or Monster Or Lion) Roar | zglar | [freesound](https://freesound.org/people/zglar/sounds/232289) |
+| `sfx_old/animals/freesound-0434849e-c5ab-4b05-bea9-7c3d0eaa3af6__elk-3-wav.mp3` | Elk 3.wav | Hyperionn | [freesound](https://freesound.org/people/Hyperionn/sounds/250188) |
+| `sfx_old/animals/freesound-079bf2b7-319a-4c39-a603-62cd0c11c5a1__hawk-screech-wav.mp3` | Hawk Screech.wav | JustinAmolsch | [freesound](https://freesound.org/people/JustinAmolsch/sounds/528625) |
+| `sfx_old/animals/freesound-0b029dc9-9484-4761-b852-2960cd78d6e5__donkey-braying-call-field-recording.mp3` | donkey braying call field recording | Garuda1982 | [freesound](https://freesound.org/people/Garuda1982/sounds/539505) |
+| `sfx_old/animals/freesound-11aa987e-8da2-4f6f-9a23-5718f1e5d3a3__steam-20.mp3` | Steam 20 | nicStage | [freesound](https://freesound.org/people/nicStage/sounds/197353) |
+| `sfx_old/animals/freesound-13b642f8-8865-4597-9462-18de26039c7f__creature-deep-growl.mp3` | Creature deep growl | vykroft | [freesound](https://freesound.org/people/vykroft/sounds/435150) |
+| `sfx_old/animals/freesound-174cfdd3-8bb7-41c4-9b23-f7cca9533f88__whale-song-lfo-s-wav.mp3` | Whale Song LFO's.wav | deleted_user_44129 | [freesound](https://freesound.org/people/deleted_user_44129/sounds/124594) |
+| `sfx_old/animals/freesound-188ff3ed-1b6e-4135-984a-ebdb667f724d__pink-llama-smack-mp3.mp3` | Pink-Llama-smack.mp3 | Pogosyd | [freesound](https://freesound.org/people/Pogosyd/sounds/662388) |
+| `sfx_old/animals/freesound-1bf658fb-cc30-48e1-b018-a9119a6bf044__wolf-without-the-echo-wav.mp3` | wolf without the echo.wav | ingsey101 | [freesound](https://freesound.org/people/ingsey101/sounds/50338) |
+| `sfx_old/animals/freesound-21d0369d-9a46-46d9-a8a0-14eb9cdb2212__pterodactyl-by-louie-the-cat-wav.mp3` | Pterodactyl by Louie the Cat.wav | bunker2001 | [freesound](https://freesound.org/people/bunker2001/sounds/677246) |
+| `sfx_old/animals/freesound-24bb98fd-46e3-4b7a-b455-441bc91df4f4__hippo-grunts-roar.mp3` | Hippo Grunts Roar | TheVeoMammoth11 | [freesound](https://freesound.org/people/TheVeoMammoth11/sounds/492652) |
+| `sfx_old/animals/freesound-2907103c-a7d0-44b0-b03e-b6e73106fa29__african-penguins-at-boulders-beach.mp3` | African penguins at Boulders Beach | Vortichez | [freesound](https://freesound.org/people/Vortichez/sounds/545415) |
+| `sfx_old/animals/freesound-2c0e8518-d5cd-41b0-b648-5ffe0d95f532__fake-monkey-chatter-001-wav.mp3` | FAKE MONKEY CHATTER 001.wav | sandyrb | [freesound](https://freesound.org/people/sandyrb/sounds/41382) |
+| `sfx_old/animals/freesound-311f5304-a34b-4583-abcb-fc0245fff2f7__laughing-mouse-squirrel-cartoon.mp3` | Laughing Mouse Squirrel Cartoon | dersuperanton | [freesound](https://freesound.org/people/dersuperanton/sounds/436168) |
+| `sfx_old/animals/freesound-3c0b57ef-a478-45ef-934d-d195becccd09__rhino-24-wav.mp3` | Rhino-24.wav | patchen | [freesound](https://freesound.org/people/patchen/sounds/3395) |
+| `sfx_old/animals/freesound-41bb087c-02f6-4a57-af1f-e4895071fbd2__gallop-fast-wav.mp3` | gallop-fast.wav | andrescompovigo | [freesound](https://freesound.org/people/andrescompovigo/sounds/220028) |
+| `sfx_old/animals/freesound-436cdc07-bfde-47a0-a824-fecf468425b1__zebra-ms20-filter-very-analog.mp3` | Zebra Ms20 filter very analog | EKVelika | [freesound](https://freesound.org/people/EKVelika/sounds/252299) |
+| `sfx_old/animals/freesound-43755c8b-fbec-4c0c-b6ad-56f5a94d5023__jackal-m4a.mp3` | Jackal.m4a | djfroyd | [freesound](https://freesound.org/people/djfroyd/sounds/533726) |
+| `sfx_old/animals/freesound-43d8586b-05f2-4b45-9fce-e400e7842e44__cat-meow-02-wav.mp3` | cat meow 02.wav | Kyster | [freesound](https://freesound.org/people/Kyster/sounds/79114) |
+| `sfx_old/animals/freesound-47f8c00c-e779-4056-b272-d186c706b57b__hyacinth-macaw02-wav.mp3` | hyacinth_macaw02.wav | soundbytez | [freesound](https://freesound.org/people/soundbytez/sounds/111028) |
+| `sfx_old/animals/freesound-4b9f23e0-649b-4059-87d5-b5ffed047586__green-winged-macaw-wav.mp3` | green_winged_macaw.wav | soundbytez | [freesound](https://freesound.org/people/soundbytez/sounds/111075) |
+| `sfx_old/animals/freesound-4bf11b7c-f916-4ac3-9f74-fc98732223bd__freewilly-mp3.mp3` | freewilly.mp3 | mjudo12 | [freesound](https://freesound.org/people/mjudo12/sounds/74908) |
+| `sfx_old/animals/freesound-5097a3e1-e656-441f-baec-adec7b4d02f4__sheep-bleats-03-160830-0957-wav.mp3` | sheep bleats 03 160830_0957.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/365408) |
+| `sfx_old/animals/freesound-56a7dcb4-850d-40d1-9ed8-8798be0c2ae5__chicken.mp3` | Chicken | dersuperanton | [freesound](https://freesound.org/people/dersuperanton/sounds/435882) |
+| `sfx_old/animals/freesound-57a811db-0d17-4f47-8744-b9a8a7d3cb01__atmos-flamingo.mp3` | Atmos Flamingo | RawOperator | [freesound](https://freesound.org/people/RawOperator/sounds/720398) |
+| `sfx_old/animals/freesound-5854a13f-39ef-431a-830b-b6f402c3f927__engine-on-fiat-panda-2007-internal-02-wav.mp3` | Engine On Fiat Panda 2007 Internal 02.wav | GiovanniProvenzale | [freesound](https://freesound.org/people/GiovanniProvenzale/sounds/237170) |
+| `sfx_old/animals/freesound-5bfe724c-5849-4448-a0e7-cf771d916ed9__rhino-26-wav.mp3` | Rhino-26.wav | patchen | [freesound](https://freesound.org/people/patchen/sounds/3397) |
+| `sfx_old/animals/freesound-6144fcb5-c4a4-498b-be29-cf4f9156a262__hysterical12-wav.mp3` | hysterical12.wav | theplax | [freesound](https://freesound.org/people/theplax/sounds/547675) |
+| `sfx_old/animals/freesound-6185b7d2-c9dd-4369-835e-28a8f4f04382__rooster-crow.mp3` | Rooster Crow | DrinkingWindGames | [freesound](https://freesound.org/people/DrinkingWindGames/sounds/650879) |
+| `sfx_old/animals/freesound-638b666e-5f61-40e1-969e-5e450e6ceee5__baby-goat-bleating.mp3` | Baby Goat Bleating | OBXJohn | [freesound](https://freesound.org/people/OBXJohn/sounds/266616) |
+| `sfx_old/animals/freesound-6674ec7f-a510-4667-9c3f-8827b27b90e2__midsized-dog-bark-02.mp3` | Midsized Dog Bark 02 | noctaro | [freesound](https://freesound.org/people/noctaro/sounds/242403) |
+| `sfx_old/animals/freesound-71c0c815-2532-4135-b2d7-8513632caeb3__bird-screech-flac.mp3` | bird screech.flac | tim.kahn | [freesound](https://freesound.org/people/tim.kahn/sounds/34356) |
+| `sfx_old/animals/freesound-72790e23-f131-4641-899d-2e2c93da4605__dinosaur-roars-pack-2.mp3` | Dinosaur Roars Pack 2 | GreatNate98 | [freesound](https://freesound.org/people/GreatNate98/sounds/586545) |
+| `sfx_old/animals/freesound-75415a8e-9c84-4d86-9cab-dfb14af56fc0__outdoor-piano-harp-2-wav.mp3` | outdoor piano harp 2.wav | neguscat | [freesound](https://freesound.org/people/neguscat/sounds/427497) |
+| `sfx_old/animals/freesound-7581f31d-ac43-406f-ab47-9ca29a1fbb1e__penguin-pizza-thanks-voice-cc-by-3-freesound-org.mp3` | Penguin Pizza Thanks Voice [CC-BY 3, Freesound.org] | qubodup | [freesound](https://freesound.org/people/qubodup/sounds/180167) |
+| `sfx_old/animals/freesound-75fe1c0a-c2c1-40b8-a4e8-1e6e93d04b2d__small-dog-barking.mp3` | Small dog barking | VlatkoBlazek | [freesound](https://freesound.org/people/VlatkoBlazek/sounds/261020) |
+| `sfx_old/animals/freesound-7a2989e6-26d1-4d0f-9247-0f7d56ce2244__hippo-gargouillis-amb-oiseaux-aif.mp3` | Hippo-Gargouillis+amb oiseaux.aif | roubignolle | [freesound](https://freesound.org/people/roubignolle/sounds/35134) |
+| `sfx_old/animals/freesound-7ded7cce-e933-498a-8896-dd404db73526__large-dinosaur-roar.mp3` | Large Dinosaur Roar | BESTROFLMAN | [freesound](https://freesound.org/people/BESTROFLMAN/sounds/212433) |
+| `sfx_old/animals/freesound-7fd7c6ce-cd39-45f3-b397-832c8463233b__elephant-trumpet-glass.mp3` | Elephant Trumpet Glass | be-steele | [freesound](https://freesound.org/people/be-steele/sounds/711197) |
+| `sfx_old/animals/freesound-82906996-d951-4fec-979f-613b34efad5d__rhinos-clashing.mp3` | Rhinos Clashing | iamaviolin | [freesound](https://freesound.org/people/iamaviolin/sounds/463032) |
+| `sfx_old/animals/freesound-8f33e5f1-e1ab-4a36-bc1c-3e7f7cfc32e1__elk-2-wav.mp3` | Elk 2.wav | Hyperionn | [freesound](https://freesound.org/people/Hyperionn/sounds/250189) |
+| `sfx_old/animals/freesound-95b4a255-4409-49c4-8527-4357f213910b__ambience-flamingo.mp3` | Ambience Flamingo | RawOperator | [freesound](https://freesound.org/people/RawOperator/sounds/720381) |
+| `sfx_old/animals/freesound-9c2a13d9-bbf2-42dd-b833-457510c24867__creature-deep-growl-2.mp3` | Creature deep growl 2 | vykroft | [freesound](https://freesound.org/people/vykroft/sounds/435151) |
+| `sfx_old/animals/freesound-9d7f1c60-5617-48b3-9180-b0ef3f02af7a__monster-growl-01-wav.mp3` | monster_growl_01.wav | aesqe | [freesound](https://freesound.org/people/aesqe/sounds/49127) |
+| `sfx_old/animals/freesound-9f534a52-5785-4a15-b006-baf3bb178c5f__engine-on-fiat-panda-2007-internal-01-wav.mp3` | Engine On Fiat Panda 2007 Internal 01.wav | GiovanniProvenzale | [freesound](https://freesound.org/people/GiovanniProvenzale/sounds/237171) |
+| `sfx_old/animals/freesound-a1979bec-e44a-4296-b192-b5faf6347a90__hippo-oiseaux-gnous2-aif.mp3` | Hippo, oiseaux, gnous2.aif | roubignolle | [freesound](https://freesound.org/people/roubignolle/sounds/35133) |
+| `sfx_old/animals/freesound-a410de5d-eeca-496b-abbe-2c0a2442653f__jbf-squirrel-run-wav.mp3` | JBF Squirrel Run.wav | cmusounddesign | [freesound](https://freesound.org/people/cmusounddesign/sounds/119816) |
+| `sfx_old/animals/freesound-acd892b7-fd62-46d6-894f-f03e8f8bc8bc__sheep-bleats-007-wav.mp3` | sheep bleats 007.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/515878) |
+| `sfx_old/animals/freesound-adfe11b7-fbcf-4886-9d4e-7a5480215099__turkey-gobble-01-wav.mp3` | turkey gobble 01.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/344277) |
+| `sfx_old/animals/freesound-ae5c87c4-2d52-4526-9f7e-4431e1adbeb7__190155-peacockssquawking-wav.mp3` | 190155_PeacocksSquawking.wav | GaelanW | [freesound](https://freesound.org/people/GaelanW/sounds/490081) |
+| `sfx_old/animals/freesound-af9a552a-23df-40ec-b720-07b85d2f4141__kangaroo-australia-accent-mp3.mp3` | kangaroo australia accent.mp3 | MilliiStewart15 | [freesound](https://freesound.org/people/MilliiStewart15/sounds/566935) |
+| `sfx_old/animals/freesound-b50f639c-3f11-4d0f-9df1-e43b95f8f25b__gun-shot-sound-02.mp3` | Gun Shot sound_02 | GregsMedia | [freesound](https://freesound.org/people/GregsMedia/sounds/150139) |
+| `sfx_old/animals/freesound-b8d7c4c5-b21e-496a-989f-1d51898f961c__jbf-squirrel-climb-wav.mp3` | JBF Squirrel Climb.wav | cmusounddesign | [freesound](https://freesound.org/people/cmusounddesign/sounds/119815) |
+| `sfx_old/animals/freesound-be54b63c-476b-4953-a45a-98a45ecd189c__kukko-kiekuu-a-cock-rooster-crows-4-x-in-a-barny.mp3` | Kukko kiekuu / A cock, rooster crows 4 x in a barnyard | YleArkisto | [freesound](https://freesound.org/people/YleArkisto/sounds/249724) |
+| `sfx_old/animals/freesound-c01a192f-e7d4-4c7e-859c-e9eb118f0474__goat-bleat-01-wav.mp3` | goat bleat 01.wav | klankbeeld | [freesound](https://freesound.org/people/klankbeeld/sounds/343025) |
+| `sfx_old/animals/freesound-c185f2b6-2c91-4927-a4dc-fd96cc938753__barred-owl-wav.mp3` | barred_owl.wav | soundbytez | [freesound](https://freesound.org/people/soundbytez/sounds/110988) |
+| `sfx_old/animals/freesound-c30b4170-26a0-4c07-a9ac-0431af4848a6__more-raccoon-noises-m4a.mp3` | More Raccoon Noises.m4a | MoveAwayPodcast | [freesound](https://freesound.org/people/MoveAwayPodcast/sounds/555365) |
+| `sfx_old/animals/freesound-c65e3ccf-c316-4555-a780-822df766d2aa__outdoor-piano-harp-1-wav.mp3` | outdoor piano harp 1.wav | neguscat | [freesound](https://freesound.org/people/neguscat/sounds/427498) |
+| `sfx_old/animals/freesound-ca55b47f-03ec-4011-8f51-c77f0ffc2858__low-and-short-monster-growl-or-purr.mp3` | Low and Short Monster Growl or Purr | djlprojects | [freesound](https://freesound.org/people/djlprojects/sounds/398254) |
+| `sfx_old/animals/freesound-cdf26b3f-1cb2-48fd-a704-0a0a25ef1e52__angry-snake-hiss-pass-long-2-csg-mp3.mp3` | angry snake hiss pass long 2<CsG>.mp3 | csaszi | [freesound](https://freesound.org/people/csaszi/sounds/252769) |
+| `sfx_old/animals/freesound-d32373c6-a5a6-4feb-a2c5-668e72a91c42__the-frogs-croaking.mp3` | The frogs croaking | seenms | [freesound](https://freesound.org/people/seenms/sounds/518687) |
+| `sfx_old/animals/freesound-d3972d37-e194-4299-8235-35cc2d8de259__dog-barking-2-bullmastiff-aif.mp3` | dog barking 2 (Bullmastiff).aif | Tomlija | [freesound](https://freesound.org/people/Tomlija/sounds/101415) |
+| `sfx_old/animals/freesound-d753c721-10fd-4671-9218-1d0614572ac2__network-soft-pingpong-aif.mp3` | network(soft pingpong).aif | plagasul | [freesound](https://freesound.org/people/plagasul/sounds/253385) |
+| `sfx_old/animals/freesound-d7c1d5d6-473a-4cd2-b3f8-cd8f5dcbcd14__tv-static-penguin-snow-globe-game.mp3` | TV static (Penguin Snow Globe Game) | Beetlemuse | [freesound](https://freesound.org/people/Beetlemuse/sounds/529958) |
+| `sfx_old/animals/freesound-d9e988a8-cf41-4ed5-8b0c-a3788b5db09a__wanderermalletloop-aif.mp3` | wanderermalletloop.aif | plagasul | [freesound](https://freesound.org/people/plagasul/sounds/253383) |
+| `sfx_old/animals/freesound-da943447-f99b-4641-bf1b-8f1ad184f5be__lions-roar-at-lincoln-park-zoo-wav.mp3` | Lions Roar at Lincoln Park Zoo.wav | Terwelp | [freesound](https://freesound.org/people/Terwelp/sounds/24797) |
+| `sfx_old/animals/freesound-daadbbbb-da9d-452b-adf5-394d7b24aeb0__e-type-jaguar-car-engine-rev-twice-mono-wav.mp3` | E-type Jaguar, car engine, rev-twice ,mono.wav | Dan_AudioFile | [freesound](https://freesound.org/people/Dan_AudioFile/sounds/614695) |
+| `sfx_old/animals/freesound-de4722e1-13ea-476e-acc9-f69aadb64595__the-frogs-croaking-on-the-lake-shore.mp3` | The frogs croaking on the lake shore | seenms | [freesound](https://freesound.org/people/seenms/sounds/518678) |
+| `sfx_old/animals/freesound-e0621763-e14c-4a28-8d12-b0146efbe397__old-fiat-panda-engine-starts-stops.mp3` | Old Fiat Panda Engine Starts-Stops | fabio.marchionni | [freesound](https://freesound.org/people/fabio.marchionni/sounds/610977) |
+| `sfx_old/animals/freesound-e10fd0c5-6bc7-4778-8347-39a14efdc7a7__lmao-4-bursts.mp3` | LMAO 4 bursts | Mafon2 | [freesound](https://freesound.org/people/Mafon2/sounds/253598) |
+| `sfx_old/animals/freesound-e4c83195-065a-478a-9afb-a534d9a82c47__otters-squeaking-wav.mp3` | Otters Squeaking.wav | Motion_S | [freesound](https://freesound.org/people/Motion_S/sounds/221761) |
+| `sfx_old/animals/freesound-e881c7a7-2082-4c5c-9f8d-43bfd39208d9__rugido-guepardo-wav.mp3` | Rugido_Guepardo.wav | Thingy17 | [freesound](https://freesound.org/people/Thingy17/sounds/470894) |
+| `sfx_old/animals/freesound-eb737a51-f05d-4edf-a8db-5bf883b94c40__e-type-jaguar-car-engine-rev-idle-mono-wav.mp3` | E-type Jaguar, car engine, rev, idle ,mono.wav | Dan_AudioFile | [freesound](https://freesound.org/people/Dan_AudioFile/sounds/614700) |
+| `sfx_old/animals/freesound-ef1c4433-f1e6-4515-a5d2-6940ae0361d9__dragon-roar.mp3` | Dragon roar | veroma | [freesound](https://freesound.org/people/veroma/sounds/169055) |
+| `sfx_old/animals/freesound-f09b7059-3d26-4492-aabe-58aac83a0f7a__dinosaur-roars-pack-1.mp3` | Dinosaur Roars Pack 1 | GreatNate98 | [freesound](https://freesound.org/people/GreatNate98/sounds/586546) |
+| `sfx_old/animals/freesound-fdd523f2-db48-47ff-b141-3f474433ee81__dinosaur-loud-roar2-mp3.mp3` | Dinosaur_Loud Roar2.mp3 | CGEffex | [freesound](https://freesound.org/people/CGEffex/sounds/89550) |
+| `sfx_old/animals/freesound-fe6e32c6-373f-425f-8288-bb06b8d5b544__eagle-owl-mp3.mp3` | eagle owl.mp3 | soundmary | [freesound](https://freesound.org/people/soundmary/sounds/194944) |
