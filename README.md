@@ -137,6 +137,21 @@ python tools/diag_api.py --out diag/latest.txt   # 在能连 Openverse 的机器
 在 Actions 里由 `diag-api` 工作流自动跑，报告提交到 `diag/latest.txt`——**日志要登录才能看，
 报告提交回仓库后本地 `git pull` 就能读**。
 
+## 补缺失的元数据
+
+早期采集时 `manifest.jsonl` 被 workflow 的 `git pull --autostash` 覆盖过，导致一部分
+已下载的音频没有作者/许可证记录。`tools/backfill_meta.py` 会按文件名里的 ID 逐条回查
+Openverse 详情接口补回记录，并重新生成 `ATTRIBUTION.md` 与 `credits.csv`：
+
+```powershell
+python tools/backfill_meta.py --dry-run          # 先看还差多少条
+python tools/backfill_meta.py --limit 120        # 分批补，方便中断续跑
+```
+
+仓库里的 `backfill-meta` 工作流会自动跑它（每 120 条提交一次，中断不丢进度），也可以
+**Actions → backfill-meta → Run workflow** 手动触发。抓取脚本本身已同步修正：workflow
+的 wip 提交现在会把 `manifest.jsonl` 一起提交，不会再丢记录。
+
 ## 提升额度（可选）
 
 匿名额度很低。到 <https://openverse.org> 注册后申请 API client，在仓库
