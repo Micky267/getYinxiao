@@ -8,6 +8,15 @@
 
 > 说明：许可是**作品本身**的授权，不是 Openverse 授予的。CC0 / CC-BY 无论来自哪里都允许再分发；选 Openverse 是因为它是索引，许可证字段最规范、最好批量核对。
 
+仓库分两层，**不要手工改音频**：
+
+| 目录 | 是什么 | 谁生成 |
+|---|---|---|
+| `sfx_old/` | 原始素材（抓取时的文件名与时长） | GitHub Actions 自动提交 |
+| `sfx_new/` | 成品（按规格裁剪、统一编码、标题在前命名） | 本地 `python tools/build.py` |
+
+两层都进 Git，`.gitignore` 只忽略中间产物。想调整规格就改 `tools/build.py` 再重跑，原始层永远保持干净。
+
 ## 为什么走 GitHub Actions
 
 `api.openverse.org` 在国内多地 DNS 被污染（解析到无关 IP），本机直连会超时。
@@ -15,16 +24,7 @@ GitHub Actions 跑在境外，可以直连，而且跑完能把文件直接提�
 
 ## 用法
 
-### 1. 推送本仓库
-
-```powershell
-cd getYinxiao
-git add -A
-git commit -m "feat: openverse sfx fetcher"
-git push -u origin main
-```
-
-### 2. 触发采集
+### 1. 触发采集
 
 打开仓库 **Actions → fetch-sfx → Run workflow**，填写：
 
@@ -35,12 +35,75 @@ git push -u origin main
 | per_query | 每个关键词最多几条，留空自动分配 | 自动 |
 | licenses | Openverse 许可证代码 | `cc0,by` |
 
-跑完会自动把音频提交到 `sfx/` 目录（提交信息 `chore: fetch sfx (...)`），同时上传一份 artifact。
-本地执行 `git pull` 即可拿到全部文件。
+跑完会按分类逐个提交到 `sfx_old/`（提交信息 `chore: fetch sfx <分类> (...)`），每类跑完立刻提交，所以随时能 `git pull` 看到进度。`animals` 单独给更大预算（默认 260 条），因为物种关键词最多。
 
-> 首次 push 时如果 `presets.json` 或脚本有变化，workflow 也会自动跑一次。
+> `presets.json` / `fetch_openverse.py` / workflow 自身有改动被 push 时也会自动跑一次。
 
-### 3. 本地运行（需要能访问 Openverse）
+### 2. 本地生成成品
+
+需要 `ffmpeg` 与 `ffprobe`（Windows 用 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) 的 release build，解压后把 `bin` 目录传进来即可）：
+
+```powershell
+python tools/build.py --ffmpeg "D:\ffmpeg\bin\ffmpeg.exe" --ffprobe "D:\ffmpeg\bin\ffprobe.exe" --dry-run
+python tools/build.py --ffmpeg "D:\ffmpeg\bin\ffmpeg.exe" --ffprobe "D:\ffmpeg\bin\ffprobe.exe"
+```
+
+`--dry-run` 只打印每条会怎么处理，不写文件；真跑约 15 分钟（2–3 分钟的环境音要整段解码）。
+
+## 成品规格（2026-11-30 定稿）
+
+先按 -40 dB 门限砍掉首尾静音，得到「有效时长」，再按分类处理：
+
+**animals**
+- 有效时长 < 0.8s：重复 2 次，中间静音 0.2s
+- 有效时长 > 6s：取能量最强的 6s
+- 其余：只砍首尾静音
+
+**其他四个分类（traffic / life / ambience / human）**
+- 有效时长 > 10s：取前 10s
+- 其余：只砍首尾静音
+
+所有成品统一 16 kHz 单声道、128 kbps mp3，文件名改成「标题_源站-ID」：
+
+```text
+freesound-856405__raining-in-bangkok.mp3   →   raining-in-bangkok_freesound-856405_.mp3
+```
+
+标题在前，找东西时不用记 ID；ID 留在名字和 `manifest.jsonl` 里，用于溯源和署名。
+
+明细写在 `sfx_new/build_report.json`：每条的原时长、有效时长、成品时长、走了哪条规则。
+
+## 输出结构
+
+```text
+sfx_old/                     原始层（Actions 提交）
+├── animals/   freesound-<uuid>__<slug>.mp3
+├── traffic/
+├── life/
+├── ambience/
+├── human/
+├── manifest.jsonl           每条记录的完整元数据（含 sha256、原始 URL、许可证）
+├── ATTRIBUTION.md           按许可证分组、可直接贴进「关于/版权」页
+└── credits.csv              表格版署名清单
+
+sfx_new/                     成品层（build.py 生成）
+├── animals/   <slug>_freesound-<uuid>_.mp3
+├── traffic/  life/  ambience/  human/
+└── build_report.json        每条的处理方式与时長
+```
+
+## 合规要点
+
+1. **只分发 CC0 / CC-BY**。CC-BY 必须在产品的「关于/版权」页（或随包文档）里保留署名，直接引用 `ATTRIBUTION.md`。
+2. **不要单独售卖音效文件本身**，作为产品功能的一部分分发没问题。
+3. 保留 `manifest.jsonl`：它是每条音效的来源凭证，被质疑时可逐条回溯。
+4. 排除项：NC（禁止商用）、ND（禁止改编）、来源站点要求登录的素材（脚本会跳过下载失败的）。
+
+## 扩充关键词
+
+编辑 `presets.json` 里的 `queries`（英文关键词效果最好，Openverse 对中文支持一般），提交后 Actions 会自动按新关键词补齐，已下载的不会重复（按 `foreign_landing_url` 去重）。
+
+## 本地直连调试（需要能访问 Openverse）
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -58,13 +121,13 @@ python fetch_openverse.py --all --total 400
 --source freesound        音频来源，默认 freesound（真正的音效库，别用 jamendo，那是音乐）
 --pages 2                 每个关键词翻几页
 --page-size 20            每页条数（匿名最多 20，带 token 最多 500；超了 API 直接 401）
---out sfx                 输出目录
+--out sfx_old             输出目录
 --dry-run                 只搜不下载
 ```
 
 退出码：`0` 正常；`3` 说明「有候选但全下载失败」或「一个关键词都没搜到」——CI 会因此变红，不会假绿。
 
-### 4. 出问题了先跑体检
+## 出问题了先跑体检
 
 ```text
 python tools/diag_api.py --out diag/latest.txt   # 在能连 Openverse 的机器上
@@ -74,7 +137,7 @@ python tools/diag_api.py --out diag/latest.txt   # 在能连 Openverse 的机器
 在 Actions 里由 `diag-api` 工作流自动跑，报告提交到 `diag/latest.txt`——**日志要登录才能看，
 报告提交回仓库后本地 `git pull` 就能读**。
 
-### 5. 提升额度（可选）
+## 提升额度（可选）
 
 匿名额度很低。到 <https://openverse.org> 注册后申请 API client，在仓库
 **Settings → Secrets and variables → Actions** 里加：
@@ -84,36 +147,8 @@ python tools/diag_api.py --out diag/latest.txt   # 在能连 Openverse 的机器
 
 脚本会自动走 `client_credentials` 换 token。
 
-## 输出结构
-
-```text
-sfx/
-├── animals/   freesound-856405__raining-in-bangkok.mp3
-├── traffic/
-├── life/
-├── ambience/
-├── human/
-├── manifest.jsonl     每条记录的完整元数据（含 sha256、原始 URL、许可证）
-├── ATTRIBUTION.md     按许可证分组、可直接贴进"关于/版权"页
-├── credits.csv        表格版署名清单
-└── failed 记录在日志里，重跑会自动跳过已下载文件
-```
-
-文件命名：`<来源>-<id>__<标题slug>.<扩展名>`，天然去重，重跑不会重复下载。
-
-## 合规要点
-
-1. **只分发 CC0 / CC-BY**。CC-BY 必须在产品的"关于/版权"页（或随包文档）里保留署名，直接引用 `ATTRIBUTION.md`。
-2. **不要单独售卖音效文件本身**，作为产品功能的一部分分发没问题。
-3. 保留 `manifest.jsonl`：它是每条音效的来源凭证，被质疑时可逐条回溯。
-4. 排除项：NC（禁止商用）、ND（禁止改编）、来源站点要求登录的素材（脚本会跳过下载失败的）。
-
-## 扩充关键词
-
-编辑 `presets.json` 里的 `queries`（英文关键词效果最好，Openverse 对中文支持一般），
-提交后 Actions 会自动按新关键词补齐，已下载的不会重复。
-
 ## 目录约定
 
-本仓库只做"采集 + 生成清单"，不承担音频编辑。素材接入产品时，把 `sfx/` 复制到
-主项目（例如 `assets/sfx/`），或直接用 `manifest.jsonl` 生成索引。
+本仓库只做「采集 + 生成成品」，不承担播放与业务逻辑。接入产品时把 `sfx_new/` 复制到主项目
+（例如 `assets/sfx/`，主项目 `desktop/backend/build_sidecar.ps1` 会把整个 `assets/` 打进 MSI），
+或直接用 `manifest.jsonl` 生成索引。

@@ -259,7 +259,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pages", type=int, default=2, help="每个关键词翻几页")
     parser.add_argument("--page-size", type=int, default=20,
                         help="每页返回条数（匿名最多 20，带 token 最多 500）")
-    parser.add_argument("--out", default="sfx", help="输出目录")
+    parser.add_argument("--out", default="sfx_old", help="输出目录")
     parser.add_argument("--presets", default="presets.json")
     parser.add_argument("--dry-run", action="store_true", help="只搜不下")
     args = parser.parse_args(argv)

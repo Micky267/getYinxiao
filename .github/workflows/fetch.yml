@@ -67,21 +67,24 @@ jobs:
             IFS=',' read -r -a LIST <<< "$CATS"
           fi
           count=${#LIST[@]}
-          budget=$(( TOTAL / count ))
-          [ "$budget" -lt 1 ] && budget=1
-          echo "分类: ${LIST[*]}  每类 $budget 条"
+          BASE=$(( TOTAL / count ))
+          [ "$BASE" -lt 1 ] && BASE=1
+          ANIMALS_BUDGET="${ANIMALS_BUDGET:-260}"
+          echo "分类: ${LIST[*]}  每类 $BASE 条（animals 用 $ANIMALS_BUDGET）"
 
           fail=0
           for cat in "${LIST[@]}"; do
             cat="$(echo "$cat" | xargs)"
             echo "::group::== 采集 $cat ($budget 条) =="
+            budget="$BASE"
+            if [ "$cat" = "animals" ]; then budget="$ANIMALS_BUDGET"; fi
             ARGS=(--category "$cat" --total "$budget" --license "$LICENSES" --pages 1)
             if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
             echo "python fetch_openverse.py ${ARGS[*]}"
             python fetch_openverse.py "${ARGS[@]}" || fail=1
             echo "::endgroup::"
 
-            git add -A sfx
+            git add -A sfx_old
             if git diff --cached --quiet; then
               echo "[$cat] 没有新增文件"
               continue
@@ -100,8 +103,8 @@ jobs:
             echo "### 采集结果"
             echo ""
             echo '```'
-            find sfx -type f \( -name '*.mp3' -o -name '*.ogg' -o -name '*.wav' -o -name '*.flac' -o -name '*.m4a' \) | wc -l | xargs echo "音频文件数:"
-            du -sh sfx 2>/dev/null | xargs echo "总大小:"
+            find sfx_old -type f \( -name '*.mp3' -o -name '*.ogg' -o -name '*.wav' -o -name '*.flac' -o -name '*.m4a' \) | wc -l | xargs echo "音频文件数:"
+            du -sh sfx_old 2>/dev/null | xargs echo "总大小:"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           exit $fail
@@ -111,6 +114,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: sfx-${{ github.run_number }}
-          path: sfx
+          path: sfx_old
           if-no-files-found: warn
           retention-days: 30
