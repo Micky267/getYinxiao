@@ -3,7 +3,7 @@
 本文件由 `fetch_openverse.py` 自动生成，请勿手改。
 把本目录的音频随产品分发时，**必须**保留本文件（CC0 除外，但建议保留）。
 
-共 797 条音效。
+共 800 条音效。
 
 ## CC0 1.0（公共领域贡献，可自由商用与再分发）（520 条）
 
@@ -530,7 +530,7 @@
 | `sfx_old/traffic/freesound-fb99e0b6-12af-44d0-9110-0cef61556788__car-engine-start-inside-wav.mp3` | Car Engine Start (inside).wav | mitsukocz | [freesound](https://freesound.org/people/mitsukocz/sounds/346866) |
 | `sfx_old/traffic/freesound-fc307a84-7d50-414b-a84c-51fdf881d52c__ambulence-siren.mp3` | Ambulence Siren | sounddesigndillon | [freesound](https://freesound.org/people/sounddesigndillon/sounds/735102) |
 
-## CC BY（需署名）（277 条）
+## CC BY（需署名）（280 条）
 
 | 文件 | 标题 | 作者 | 原始页面 |
 |---|---|---|---|
@@ -667,6 +667,9 @@
 | `sfx/traffic/freesound-df39815f-2daa-41fe-ae84-5ce094a137f6__train-passing-close-left-to-right-a-wav.mp3` | Train Passing, Close, Left to Right, A.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/346371) |
 | `sfx/traffic/freesound-e8b5b980-02da-49ef-a1f1-14e9552ad95d__bus-truck-horn-blast-wav.mp3` | Bus Truck Horn Blast (wav) | DominikBraun | [freesound](https://freesound.org/people/DominikBraun/sounds/504565) |
 | `sfx/traffic/freesound-f8722b60-f92f-484f-9694-77608eec5db4__french-police-siren-ste-025-wav.mp3` | French police siren STE-025.wav | clapclapcinoeil | [freesound](https://freesound.org/people/clapclapcinoeil/sounds/388972) |
+| `sfx_old/ambience/freesound-65181920-1ada-41ce-8c63-e5fb4cc3f703__rbh-rain-01-wav.mp3` | rbh rain 01.wav | RHumphries | [freesound](https://freesound.org/people/RHumphries/sounds/2519) |
+| `sfx_old/ambience/freesound-dd171931-e90d-49de-8e52-104e6ec16cf1__rbh-rain-04-wav.mp3` | rbh rain 04.wav | RHumphries | [freesound](https://freesound.org/people/RHumphries/sounds/2522) |
+| `sfx_old/ambience/freesound-ee3879dc-3906-4358-a105-3e65cbf11743__rain-moderate-b-wav.mp3` | Rain, Moderate, B.wav | InspectorJ | [freesound](https://freesound.org/people/InspectorJ/sounds/401276) |
 | `sfx_old/animals/freesound-002e17d5-0019-484c-95ae-7806ee5d6ff5__panicking-bat-squeaks-chirps-buzzes.mp3` | Panicking Bat Squeaks, Chirps, Buzzes | SiriusBizdness | [freesound](https://freesound.org/people/SiriusBizdness/sounds/704181) |
 | `sfx_old/animals/freesound-01c32845-432e-4156-a7f1-caa23e265af0__dinosaur-far-off-dinosaur-step-mp3.mp3` | Dinosaur_Far off dinosaur step.mp3 | CGEffex | [freesound](https://freesound.org/people/CGEffex/sounds/89548) |
 | `sfx_old/animals/freesound-033c1f03-b4ec-49a1-93a9-de2b3fa95ef5__zombie-or-monster-or-lion-roar.mp3` | Zombie (Or Monster Or Lion) Roar | zglar | [freesound](https://freesound.org/people/zglar/sounds/232289) |
