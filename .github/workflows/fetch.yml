@@ -92,7 +92,7 @@ jobs:
               echo "[$cat] $n 个文件, 日志 $(wc -l < diag/fetch.log) 行"
               if [ "$n" != "$last" ]; then
                 last=$n
-                git add -A "sfx_old/$cat" diag/fetch.log 2>/dev/null || true
+                git add -A "sfx_old/$cat" "sfx_old/manifest.jsonl" diag/fetch.log 2>/dev/null || true
                 git -c user.name=sfx-bot -c user.email=sfx-bot@users.noreply.github.com                     commit -q -m "wip: fetch $cat ($n)" || true
                 for i in 1 2 3; do
                   git pull --rebase --autostash origin main >/dev/null 2>&1 || true
