@@ -75,9 +75,9 @@ jobs:
           fail=0
           for cat in "${LIST[@]}"; do
             cat="$(echo "$cat" | xargs)"
-            echo "::group::== 采集 $cat ($budget 条) =="
             budget="$BASE"
             if [ "$cat" = "animals" ]; then budget="$ANIMALS_BUDGET"; fi
+            echo "::group::== 采集 $cat ($budget 条) =="
             ARGS=(--category "$cat" --total "$budget" --license "$LICENSES" --pages 1)
             if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
             echo "python fetch_openverse.py ${ARGS[*]}"
