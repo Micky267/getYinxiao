@@ -48,7 +48,13 @@ python tools/build.py --ffmpeg "D:\ffmpeg\bin\ffmpeg.exe" --ffprobe "D:\ffmpeg\b
 python tools/build.py --ffmpeg "D:\ffmpeg\bin\ffmpeg.exe" --ffprobe "D:\ffmpeg\bin\ffprobe.exe"
 ```
 
-`--dry-run` 只打印每条会怎么处理，不写文件；真跑约 15 分钟（2–3 分钟的环境音要整段解码）。
+`--dry-run` 只打印每条会怎么处理，不写文件；真跑约 4 分钟（1200 多条）。
+
+生成成品后再跑一次清单重建，把署名清单里的文件名换成成品层的名字：
+
+```powershell
+python tools/make_attribution.py
+```
 
 ## 成品规格（2026-11-30 定稿）
 
