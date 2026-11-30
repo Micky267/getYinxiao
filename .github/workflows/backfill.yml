@@ -1,4 +1,5 @@
 name: backfill-meta
+# 触发标记：改这一行可手动再跑一轮（补齐剩余缺失记录）
 
 on:
   workflow_dispatch:
