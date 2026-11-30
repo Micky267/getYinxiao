@@ -72,6 +72,7 @@ jobs:
           ANIMALS_BUDGET="${ANIMALS_BUDGET:-260}"
           echo "分类: ${LIST[*]}  每类 $BASE 条（animals 用 $ANIMALS_BUDGET）"
 
+          mkdir -p diag
           fail=0
           for cat in "${LIST[@]}"; do
             cat="$(echo "$cat" | xargs)"
@@ -80,16 +81,35 @@ jobs:
             echo "::group::== 采集 $cat ($budget 条) =="
             ARGS=(--category "$cat" --total "$budget" --license "$LICENSES" --pages 1)
             if [ -n "${PERQ:-}" ]; then ARGS+=(--per-query "$PERQ"); fi
+            : > diag/fetch.log
             echo "python fetch_openverse.py ${ARGS[*]}"
-            python fetch_openverse.py "${ARGS[@]}" || fail=1
+            python fetch_openverse.py "${ARGS[@]}" >> diag/fetch.log 2>&1 &
+            pid=$!
+            last=-1
+            while kill -0 "$pid" 2>/dev/null; do
+              sleep 60
+              n=$(find "sfx_old/$cat" -name '*.mp3' 2>/dev/null | wc -l)
+              echo "[$cat] $n 个文件, 日志 $(wc -l < diag/fetch.log) 行"
+              if [ "$n" != "$last" ]; then
+                last=$n
+                git add -A "sfx_old/$cat" diag/fetch.log 2>/dev/null || true
+                git -c user.name=sfx-bot -c user.email=sfx-bot@users.noreply.github.com                     commit -q -m "wip: fetch $cat ($n)" || true
+                for i in 1 2 3; do
+                  git pull --rebase --autostash origin main >/dev/null 2>&1 || true
+                  git push -q && break
+                  sleep 5
+                done
+              fi
+            done
+            wait "$pid" || fail=1
             echo "::endgroup::"
 
-            git add -A sfx_old
+            git add -A sfx_old diag/fetch.log
             if git diff --cached --quiet; then
               echo "[$cat] 没有新增文件"
               continue
             fi
-            git commit -q -m "chore: fetch sfx $cat ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git -c user.name=sfx-bot -c user.email=sfx-bot@users.noreply.github.com                 commit -q -m "chore: fetch sfx $cat ($(date -u +%Y-%m-%dT%H:%MZ))" || true
             pushed=0
             for i in 1 2 3; do
               git pull --rebase --autostash origin main || true
